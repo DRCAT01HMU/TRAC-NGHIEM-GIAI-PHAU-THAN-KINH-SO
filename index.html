@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRẮC NGHIỆM GIẢI PHẪU THẦN KINH SỌ</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f1f1; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #2dd4bf; border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #0d9488; }
+        .option-transition { transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- VÙNG HIỂN THỊ GIAO DIỆN REACT -->
+    <div id="root"></div>
+
+    <!-- KHU VỰC CHỨA DỮ LIỆU CÂU HỎI ĐƯỢC NHÚNG SẴN -->
+    <script type="text/template" id="quizData">
+CÂU HỎI TRẮC NGHIỆM GIẢI PHẪU THẦN KINH SỌ
+TEAMDRCAT
+Tài liệu được biên soạn dựa trên kiến thức chuẩn Y HÀ NỘI
+Phần I: Nguyên Lý Cơ Bản và Tổng Quan
+Câu 1. Có bao nhiêu đôi dây thần kinh sọ ở người?
+A. 8
+B. 10
+C. 12
+D. 14
+E. 31
+Đáp án: C
+Giải thích: Có 12 đôi thần kinh sọ, được đánh số La Mã từ I đến XII theo trình tự từ trước ra sau, từ trên xuống dưới của não. 10 trong số 12 đôi này gắn với thân não.
+Câu 2. Dây thần kinh sọ nào sau đây là dây thần kinh thuần vận động?
+A. Thần kinh I (Khứu giác)
+B. Thần kinh II (Thị giác)
+C. Thần kinh V (Sinh ba)
+D. Thần kinh VII (Mặt)
+E. Thần kinh IV (Ròng rọc)
+Đáp án: E
+Giải thích: Các dây thần kinh sọ được phân loại thành vận động, cảm giác hoặc hỗn hợp. Thần kinh IV (Ròng rọc) là một dây thuần vận động, chi phối cho cơ chéo trên. Thần kinh I và II là thuần cảm giác. Thần kinh V và VII là các dây hỗn hợp.
+Câu 3. Các sợi đối giao cảm trong các dây thần kinh sọ thuộc loại sợi nào?
+A. Sợi vận động thân thể chung 
+B. Sợi vận tạng chung 
+C. Sợi vận tạng đặc biệt 
+D. Sợi cảm tạng chung 
+E. Sợi cảm tạng đặc biệt 
+Đáp án: B
+Giải thích: Các sợi vận động trong thần kinh sọ có thể là sợi vận động cơ vân hoặc sợi đối giao cảm. Các sợi đối giao cảm được xếp vào loại sợi vận tạng chung, chi phối các cơ trơn, cơ tim và các tuyến.
+Câu 4. Nhân thần kinh sọ nào sau đây thuộc cột nhân vận động thân thể chung (GSE)?
+A. Nhân hoài nghi
+B. Nhân vận động thần kinh V
+C. Nhân thần kinh VII
+D. Nhân thần kinh XII
+E. Nhân nước bọt trên
+Đáp án: D
+Giải thích: Cột nhân nguyên ủy của các sợi vận động thân thể chung (GSE) bao gồm các nhân chi phối cho các cơ có nguồn gốc từ các đốt phôi, nằm gần đường giữa. Các nhân này là nhân thần kinh III, IV, VI (chi phối cơ ngoài nhãn cầu) và nhân thần kinh XII (chi phối cơ lưỡi).
+Câu 5. Nhân của dải đơn độc chủ yếu tiếp nhận loại sợi cảm giác nào?
+A. Cảm giác thân thể (đau, nhiệt, xúc giác)
+B. Cảm giác bản thể từ cơ
+C. Cảm tạng chung và cảm tạng đặc biệt (vị giác)
+D. Cảm giác thị giác
+E. Cảm giác thính giác và thăng bằng
+Đáp án: C
+Giải thích: Nhân đơn độc là cột nhân tiếp nhận các sợi cảm tạng chung (từ các tạng ở ngực, bụng) từ các thần kinh VII, IX, X và các sợi cảm tạng đặc biệt (vị giác) cũng từ các thần kinh VII, IX, X.
+Câu 6. Thần kinh sọ nào sau đây KHÔNG đi qua khe ổ mắt trên?
+A. Thần kinh III (Vận nhãn)
+B. Thần kinh IV (Ròng rọc)
+C. Thần kinh V2 (Hàm trên)
+D. Thần kinh VI (Giạng)
+E. Thần kinh V1 (Mắt)
+Đáp án: C
+Giải thích: Thần kinh hàm trên (V2), một nhánh của thần kinh sinh ba, rời khỏi sọ qua lỗ tròn để đi vào hố chân bướm khẩu cái. Các thần kinh III, IV, VI, và V1 (nhánh mắt của TK V) đều đi vào ổ mắt qua khe ổ mắt trên.
+Câu 7. Nguyên ủy hư của thần kinh sọ là gì?
+A. Nơi các sợi thần kinh bắt nguồn từ các nhân trong thân não.
+B. Nơi các sợi thần kinh tận cùng tại các hạch cảm giác.
+C. Nơi thần kinh sọ đi vào hoặc thoát ra khỏi bề mặt của não.
+D. Nơi thần kinh sọ đi qua các lỗ ở nền sọ.
+E. Nơi các sợi thần kinh bắt chéo đường giữa.
+Đáp án: C
+Giải thích: Nguyên ủy hư là thuật ngữ dùng để chỉ nơi mà các dây thần kinh sọ đi vào hoặc thoát ra khỏi bề mặt của não (não bộ, thân não). Đây là một mốc giải phẫu quan trọng để xác định vị trí các dây thần kinh.
+Câu 8. Hạch cảm giác của thần kinh sọ (ví dụ: hạch sinh ba) chứa thân của nơron nào trong đường dẫn truyền cảm giác?
+A. Nơron chặng thứ nhất
+B. Nơron chặng thứ hai
+C. Nơron chặng thứ ba
+D. Nơron liên hợp
+E. Nơron vận động
+Đáp án: A
+Giải thích: Nguyên ủy của các sợi cảm giác trong thần kinh sọ là các hạch cảm giác nằm trên đường đi của thần kinh. Trên con đường truyền cảm giác từ ngoại vi về vỏ não, nơron hạch cảm giác là chặng thứ nhất. Các nhân tận trong thân não là nơi synap của nơron chặng thứ hai.
+Câu 9. Tổn thương một cấu trúc đi qua lỗ gai sẽ ảnh hưởng đến dây thần kinh nào?
+A. Nhánh màng não của thần kinh hàm dưới (V3)
+B. Thần kinh hàm trên (V2)
+C. Thần kinh đá lớn
+D. Thừng nhĩ
+E. Thần kinh giạng (VI)
+Đáp án: A
+Giải thích: Nhánh màng não của thần kinh hàm dưới (V3) đi trở lại hộp sọ qua lỗ gai cùng với động mạch màng não giữa để chi phối cho màng não cứng.
+Câu 10. Cột nhân vận tạng đặc biệt (SVE) chi phối cho các cơ có nguồn gốc từ đâu?
+A. Các đốt phôi 
+B. Các cung mang 
+C. Mào thần kinh
+D. Tấm đáy của ống thần kinh
+E. Tấm cánh của ống thần kinh
+Đáp án: B
+Giải thích: Cột nhân của các sợi vận tạng đặc biệt chi phối cho các cơ có nguồn gốc từ các cung mang. Cột này bao gồm 3 nhân: nhân vận động thần kinh V (cung 1), nhân thần kinh VII (cung 2), và nhân hoài nghi (cung 3, 4, 6).
+Câu 11. Thần kinh nào sau đây có đoạn đi trong xoang hang nhưng KHÔNG nằm ở thành ngoài của xoang?
+A. Thần kinh III (Vận nhãn)
+B. Thần kinh IV (Ròng rọc)
+C. Thần kinh V1 (Mắt)
+D. Thần kinh V2 (Hàm trên)
+E. Thần kinh VI (Giạng)
+Đáp án: E
+Giải thích: Thần kinh VI (Giạng) chạy trong lòng xoang hang, dọc bên ngoài động mạch cảnh trong. Các thần kinh III, IV, V1, và V2 chạy dọc theo thành ngoài của xoang hang.
+Câu 12. Tất cả các dây thần kinh sau đều có thành phần đối giao cảm, NGOẠI TRỪ:
+A. Thần kinh III (Vận nhãn)
+B. Thần kinh V (Sinh ba)
+C. Thần kinh VII (Mặt)
+D. Thần kinh IX (Lưỡi hầu)
+E. Thần kinh X (Lang thang)
+Đáp án: B
+Giải thích: Thần kinh sinh ba (V) là một dây hỗn hợp nhưng không có các sợi đối giao cảm nguyên thủy. Tuy nhiên, các nhánh của nó (đặc biệt là V1, V2, V3) đóng vai trò là "đường đi" cho các sợi đối giao cảm từ các thần kinh III, VII, và IX đến các cơ quan đích. Các thần kinh III, VII, IX, và X đều có các nhân và sợi đối giao cảm riêng.
+Câu 13. Thần kinh nào là thần kinh sọ duy nhất thoát ra ở mặt sau của thân não?
+A. Thần kinh III (Vận nhãn)
+B. Thần kinh IV (Ròng rọc)
+C. Thần kinh VI (Giạng)
+D. Thần kinh VIII (Tiền đình-ốc tai)
+E. Thần kinh XI (Phụ)
+Đáp án: B
+Giải thích: Thần kinh ròng rọc (IV) là thần kinh sọ duy nhất thoát ra ở mặt sau của thân não (cụ thể là ở hai bên hãm màn tủy trên, dưới gò dưới).
+Câu 14. Cấu trúc nào sau đây KHÔNG đi qua lỗ tĩnh mạch cảnh?
+A. Thần kinh IX (Lưỡi hầu)
+B. Thần kinh X (Lang thang)
+C. Thần kinh XI (Phụ)
+D. Thần kinh XII (Hạ thiệt)
+E. Tĩnh mạch cảnh trong
+Đáp án: D
+Giải thích: Thần kinh hạ thiệt (XII) đi ra khỏi sọ qua ống thần kinh hạ thiệt. Các thần kinh IX, X, XI và tĩnh mạch cảnh trong đều đi qua lỗ tĩnh mạch cảnh.
+Câu 15. Thần kinh nào sau đây được coi là một phần của thần kinh trung ương thay vì một thần kinh ngoại vi thực sự?
+A. Thần kinh I (Khứu giác)
+B. Thần kinh II (Thị giác)
+C. Thần kinh V (Sinh ba)
+D. Thần kinh VIII (Tiền đình-ốc tai)
+E. Thần kinh X (Lang thang)
+Đáp án: B
+Giải thích: Thần kinh thị giác (II) về mặt cấu tạo không phải là một thần kinh thực sự mà là một dải sợi của não. Nó phát sinh từ một bọng lồi ra của gian não trong quá trình phát triển, các sợi trục của nó được bao bọc bởi myelin do tế bào ít nhánh sản xuất, và nó được bao bọc trong các lớp màng não. Do đó, nó được coi là một phần của hệ thần kinh trung ương.
+Phần II: Các Dây Thần Kinh Vận Động Nhãn Cầu và Cảm Giác Đặc Biệt
+Thần kinh I (Khứu giác) và Thần kinh II (Thị giác)
+Câu 16. Nguyên ủy của các sợi thần kinh khứu giác (I) là các tế bào nào?
+A. Tế bào mũ ni trong hành khứu
+B. Tế bào hạt trong hành khứu
+C. Nơron hai cực trong niêm mạc khứu giác
+D. Tế bào đáy của niêm mạc khứu giác
+E. Tế bào chống đỡ của niêm mạc khứu giác
+Đáp án: C
+Giải thích: Các tế bào cảm thụ khứu giác là những nơron hai cực nằm trong vùng niêm mạc khứu giác của ổ mũi. Các nhánh trục của chúng hợp lại thành các bó thần kinh khứu giác.
+Câu 17. Các sợi thần kinh khứu giác (I) đi qua cấu trúc xương nào để vào trong hộp sọ?
+A. Mảnh thẳng đứng xương sàng
+B. Lỗ tròn
+C. Lỗ bầu dục
+D. Mảnh sàng của xương sàng
+E. Ống thị giác
+Đáp án: D
+Giải thích: Khoảng 20 nhánh của thần kinh khứu giác đi qua các lỗ của mảnh sàng của xương sàng để tận cùng ở hành khứu.
+Câu 18. Một bệnh nhân bị chấn thương sọ não vùng trán, gãy xương nền sọ trước. Triệu chứng nào sau đây có khả năng xảy ra nhất do tổn thương thần kinh I?
+A. Mất vị giác
+B. Mất khứu giác 
+C. Song thị
+D. Liệt mặt
+E. Chóng mặt
+Đáp án: B
+Giải thích: Thần kinh khứu giác đi qua mảnh sàng ở nền sọ trước. Gãy xương ở vùng này có thể làm đứt các sợi thần kinh khứu giác, dẫn đến mất khứu giác.
+Câu 19. Nguyên ủy của các sợi thần kinh thị giác (II) là các tế bào nào?
+A. Tế bào nón và tế bào que
+B. Tế bào hai cực của võng mạc
+C. Tế bào hạch của võng mạc
+D. Tế bào ít nhánh
+E. Tế bào Schwann
+Đáp án: C
+Giải thích: Các sợi của thần kinh thị giác là nhánh trục của các nơron ở lớp hạch của võng mạc. Đây là nơron chặng thứ ba của đường dẫn truyền thị giác, sau các tế bào cảm thụ ánh sáng (nón, que) và các tế bào hai cực.
+Câu 20. Tại sao thần kinh thị giác (II) không bị ảnh hưởng bởi hội chứng Guillain-Barré, một bệnh của thần kinh ngoại vi?
+A. Vì nó được bảo vệ bởi các cơ ngoài nhãn cầu.
+B. Vì nó không có bao myelin.
+C. Vì bao myelin của nó được tạo bởi tế bào ít nhánh chứ không phải tế bào Schwann.
+D. Vì nó chỉ chứa các sợi cảm giác.
+E. Vì nó có đường kính rất lớn.
+Đáp án: C
+Giải thích: Thần kinh thị giác được coi là một phần của hệ thần kinh trung ương. Các sợi trục của nó được bao bọc bởi myelin do các tế bào ít nhánh sản xuất, không phải tế bào Schwann của hệ thần kinh ngoại vi. Hội chứng Guillain-Barré là một bệnh tự miễn tấn công tế bào Schwann, do đó không ảnh hưởng đến thần kinh thị giác.
+Câu 21. Cấu trúc nào sau đây đi qua ống thị giác cùng với thần kinh thị giác (II)?
+A. Tĩnh mạch mắt trên
+B. Thần kinh vận nhãn (III)
+C. Động mạch mắt
+D. Thần kinh ròng rọc (IV)
+E. Thần kinh giạng (VI)
+Đáp án: C
+Giải thích: Thần kinh thị giác (II) đi qua ống thị giác để vào hộp sọ. Trong ống thị giác, thần kinh nằm ở phía trên-trong so với động mạch mắt, là động mạch đi cùng nó qua ống.
+Câu 22. Tại giao thoa thị giác, loại sợi thần kinh nào bắt chéo sang bên đối diện?
+A. Sợi từ nửa thái dương của cả hai võng mạc
+B. Sợi từ nửa mũi của cả hai võng mạc
+C. Tất cả các sợi từ mắt phải
+D. Tất cả các sợi từ mắt trái
+E. Không có sợi nào bắt chéo
+Đáp án: B
+Giải thích: Tại giao thoa thị giác, các sợi từ nửa mũi của hai võng mạc (tương ứng với thị trường thái dương) bắt chéo nhau. Các sợi từ nửa thái dương của mỗi võng mạc (tương ứng với thị trường mũi) không bắt chéo.
+Câu 23. Một bệnh nhân có khối u tuyến yên lớn chèn ép vào phần giữa của giao thoa thị giác. Kiểu bán manh (mất thị trường) nào được dự đoán sẽ xảy ra?
+A. Bán manh đồng danh phải 
+B. Bán manh hai bên thái dương 
+C. Bán manh hai bên mũi 
+D. Mù một mắt 
+E. Bán manh góc tư trên 
+Đáp án: B
+Giải thích: Một khối u tuyến yên chèn ép vào giữa giao thoa thị giác sẽ làm tổn thương các sợi từ nửa mũi của cả hai võng mạc đang bắt chéo. Điều này dẫn đến mất thị trường ở cả hai bên thái dương, gọi là bán manh hai bên thái dương.
+Câu 24. Sau khi đi qua giao thoa thị giác, các sợi thần kinh thị giác tạo thành cấu trúc nào?
+A. Dải khứu
+B. Tia thị giác
+C. Dải thị giác
+D. Thần kinh thị giác
+E. Gối thần kinh mặt
+Đáp án: C
+Giải thích: Hầu hết các sợi trục (sợi từ võng mạc mũi bắt chéo và võng mạc thái dương không bắt chéo) chạy tiếp tục ở sau giao thoa thị giác dưới dạng các dải thị giác. Các dải thị giác này chủ yếu tận cùng ở thể gối ngoài của đồi thị.
+Câu 25. Tổn thương dải thị giác trái sẽ gây ra kiểu bán manh nào?
+A. Bán manh hai bên thái dương
+B. Bán manh hai bên mũi
+C. Bán manh đồng danh phải
+D. Bán manh đồng danh trái
+E. Mù mắt trái
+Đáp án: C
+Giải thích: Dải thị giác trái chứa các sợi từ nửa thái dương của võng mạc trái và các sợi từ nửa mũi của võng mạc phải. Cả hai nhóm sợi này đều nhận thông tin từ thị trường bên phải. Do đó, tổn thương dải thị giác trái sẽ gây ra mất thị trường bên phải của cả hai mắt, gọi là bán manh đồng danh phải.
+Câu 26. Phản xạ ánh sáng của đồng tử được trung gian bởi các sợi thần kinh thị giác tận cùng ở đâu?
+A. Thể gối ngoài
+B. Vỏ não thị giác
+C. Gò trên
+D. Các nhân trước mái
+E. Nhân trên giao thoa thị giác
+Đáp án: D
+Giải thích: Cung phản xạ ánh sáng của đồng tử bắt đầu bằng các sợi từ võng mạc đi đến các nhân trước mái ở trung não. Từ đây, các tín hiệu được chuyển tiếp đến nhân Edinger-Westphal (nhân đối giao cảm của TK III) ở cả hai bên, gây co đồng tử.
+Câu 27. Thần kinh thị giác (II) được bao bọc bởi bao nhiêu lớp màng não khi đi trong ổ mắt?
+A. Không có lớp nào
+B. Một lớp (màng cứng)
+C. Hai lớp (màng cứng và màng nhện)
+D. Ba lớp (màng cứng, màng nhện, màng nuôi)
+E. Chỉ có màng nuôi
+Đáp án: D
+Giải thích: Vì thần kinh thị giác là một phần của hệ thần kinh trung ương, nó được bao bọc trong một bao gồm ba lớp liên tiếp với ba lớp của màng não (màng cứng, màng nhện, màng nuôi).
+Câu 28. Động mạch và tĩnh mạch trung tâm võng mạc xuyên vào thần kinh thị giác ở đâu?
+A. Ngay tại đĩa thị giác
+B. Khoảng 12 mm sau nhãn cầu
+C. Trong ống thị giác
+D. Tại giao thoa thị giác
+E. Ngay trước khi vào thể gối ngoài
+Đáp án: B
+Giải thích: Động mạch và tĩnh mạch trung tâm võng mạc xuyên vào thần kinh thị giác ở khoảng 12 mm sau nhãn cầu, sau đó đi ở trung tâm của thần kinh để tới đĩa thần kinh thị.
+Câu 29. Chức năng của các sợi thần kinh thị giác tận cùng ở nhân trên giao thoa của hạ đồi là gì?
+A. Điều hòa phản xạ ánh sáng
+B. Điều hòa cử động mắt
+C. Điều hòa nhịp ngày đêm (chu kỳ ngủ-thức)
+D. Xử lý thông tin về màu sắc
+E. Xử lý thông tin về chuyển động
+Đáp án: C
+Giải thích: Một lượng nhỏ các sợi trục của tế bào hạch tận cùng ở nhân trên giao thoa thị giác của hạ đồi, nơi các chu kỳ sáng và tối của môi trường đi vào điều hòa nhịp ngày đêm.
+Câu 30. Đoạn nào của thần kinh thị giác có đường đi ngoằn ngoèo để cho phép nhãn cầu chuyển động?
+A. Đoạn nội nhãn cầu
+B. Đoạn trong ổ mắt
+C. Đoạn trong ống thị giác
+D. Đoạn trong sọ
+E. Đoạn tại giao thoa thị giác
+Đáp án: B
+Giải thích: Đoạn đi trong ổ mắt của thần kinh thị giác dài khoảng 25 mm và có đường đi hơi ngoằn ngoèo để giúp nhãn cầu có thể chuyển động tự do mà không làm căng hay tổn thương thần kinh.
+Phức hợp Vận nhãn: Thần kinh III, IV, và VI
+Câu 31. Thần kinh vận nhãn (III) KHÔNG chi phối cho cơ nào sau đây?
+A. Cơ thẳng trên
+B. Cơ thẳng ngoài
+C. Cơ thẳng trong
+D. Cơ chéo dưới
+E. Cơ nâng mi trên
+Đáp án: B
+Giải thích: Thần kinh vận nhãn (III) chi phối cho hầu hết các cơ ngoài nhãn cầu, bao gồm các cơ thẳng trên, thẳng dưới, thẳng trong, chéo dưới và cơ nâng mi trên. Cơ thẳng ngoài được chi phối bởi thần kinh giạng (VI) và cơ chéo trên được chi phối bởi thần kinh ròng rọc (IV).
+Câu 32. Nhân Edinger-Westphal là nguyên ủy của loại sợi nào trong thần kinh vận nhãn (III)?
+A. Sợi vận động cơ thẳng trên
+B. Sợi vận động cơ nâng mi trên
+C. Sợi đối giao cảm trước hạch
+D. Sợi cảm giác bản thể
+E. Sợi giao cảm sau hạch
+Đáp án: C
+Giải thích: Nhân Edinger-Westphal (hay nhân tự chủ thần kinh III) là nhân đối giao cảm, chứa các nơron trước hạch. Các sợi trục từ nhân này đi trong thần kinh III đến hạch mi, chi phối cho cơ thắt đồng tử và cơ thể mi.
+Câu 33. Một bệnh nhân bị liệt thần kinh vận nhãn (III) hoàn toàn bên phải. Dấu hiệu nào sau đây KHÔNG được mong đợi?
+A. Sụp mi (ptosis) bên phải
+B. Đồng tử giãn và không phản xạ với ánh sáng bên phải
+C. Mắt phải liếc vào trong (lác trong)
+D. Mắt phải liếc xuống dưới và ra ngoài
+E. Song thị
+Đáp án: C
+Giải thích: Liệt thần kinh III gây liệt các cơ thẳng trong, thẳng trên, thẳng dưới và chéo dưới. Do đó, mắt không thể liếc vào trong, lên trên hay xuống dưới. Do sự chi phối còn lại của cơ thẳng ngoài (TK VI) và cơ chéo trên (TK IV), nhãn cầu sẽ bị kéo ra ngoài và hơi xuống dưới. Sụp mi xảy ra do liệt cơ nâng mi trên, và giãn đồng tử do liệt cơ thắt đồng tử.
+Câu 34. Các sợi đối giao cảm của thần kinh III synap tại hạch nào?
+A. Hạch gối
+B. Hạch tai
+C. Hạch mi
+D. Hạch chân bướm khẩu cái
+E. Hạch dưới hàm
+Đáp án: C
+Giải thích: Các sợi đối giao cảm trước hạch đi trong thần kinh III được chuyển tiếp (synap) tại hạch mi. Các sợi sau hạch từ đây sẽ đi tới cơ thắt đồng tử và cơ thể mi.
+Câu 35. Thần kinh vận nhãn (III) thoát ra khỏi thân não ở đâu?
+A. Rãnh hành-cầu
+B. Mặt sau trung não
+C. Rãnh thần kinh vận nhãn ở bờ trong trụ cuống đại não
+D. Mặt bên cầu não
+E. Rãnh trước trám hành
+Đáp án: C
+Giải thích: Các sợi của thần kinh III thoát ra ở rãnh thần kinh vận nhãn, nằm tại bờ trong của trụ cuống đại não, trong hố gian cuống.
+Câu 36. Một bệnh nhân đái tháo đường đột ngột bị sụp mi và lác ngoài bên phải, nhưng kích thước và phản xạ đồng tử bình thường. Cơ chế có khả năng nhất là gì?
+A. Phình động mạch thông sau chèn ép
+B. Khối u xoang hang
+C. Nhồi máu vi mạch vào trung tâm thần kinh III
+D. Hội chứng Guillain-Barré
+E. Viêm màng não
+Đáp án: C
+Giải thích: Trong tổn thương do thiếu máu cục bộ (thường gặp ở bệnh nhân đái tháo đường), phần trung tâm của dây thần kinh III (chứa các sợi vận động cơ vân) bị ảnh hưởng, trong khi phần ngoại vi (chứa các sợi đối giao cảm cho đồng tử) được bảo tồn do được cấp máu từ các mạch máu màng nuôi. Ngược lại, chèn ép từ bên ngoài (như phình mạch) thường ảnh hưởng đến các sợi ngoại vi trước, gây giãn đồng tử sớm.
+Câu 37. Nhánh nào của thần kinh vận nhãn (III) mang các sợi đối giao cảm đến hạch mi?
+A. Nhánh trên
+B. Nhánh dưới
+C. Nhánh tới cơ thẳng trên
+D. Nhánh tới cơ nâng mi trên
+E. Thần kinh III không chia nhánh trước khi đến hạch mi
+Đáp án: B
+Giải thích: Thần kinh III chia thành nhánh trên và nhánh dưới. Nhánh dưới chi phối các cơ thẳng trong, thẳng dưới, chéo dưới và mang theo các sợi đối giao cảm. Nhánh nối từ nhánh dưới tới hạch mi được gọi là rễ đối giao cảm của hạch mi.
+Câu 38. Thần kinh ròng rọc (IV) chi phối cho cơ nào?
+A. Cơ thẳng ngoài
+B. Cơ chéo dưới
+C. Cơ chéo trên
+D. Cơ thẳng trên
+E. Cơ nâng mi trên
+Đáp án: C
+Giải thích: Thần kinh ròng rọc (IV) là một thần kinh vận động đơn thuần, chỉ chi phối cho một cơ duy nhất là cơ chéo trên (superior oblique muscle).
+Câu 39. Đặc điểm nào sau đây là độc nhất của thần kinh ròng rọc (IV)?
+A. Nó là dây thần kinh sọ dài nhất.
+B. Nó là dây thần kinh sọ nhỏ nhất.
+C. Nó thoát ra từ mặt sau thân não và các sợi của nó bắt chéo.
+D. Nó không đi qua xoang hang.
+E. Nó có cả thành phần vận động và cảm giác.
+Đáp án: C
+Giải thích: Thần kinh ròng rọc (IV) có hai đặc điểm độc nhất: nó là thần kinh sọ duy nhất thoát ra ở mặt sau của thân não, và là thần kinh sọ vận động duy nhất mà các sợi của nó bắt chéo hoàn toàn sang bên đối diện trước khi đến cơ đích.
+Câu 40. Một bệnh nhân bị liệt thần kinh ròng rọc (IV) bên phải. Bệnh nhân sẽ có triệu chứng nào sau đây?
+A. Không thể liếc mắt ra ngoài
+B. Sụp mi
+C. Khó nhìn xuống dưới và vào trong, nghiêng đầu sang bên TRÁI để giảm song thị
+D. Đồng tử giãn
+E. Mắt bị lác trong
+Đáp án: C
+Giải thích: Cơ chéo trên có chức năng chính là đưa mắt xuống dưới và xoay trong. Khi liệt cơ này, bệnh nhân sẽ bị song thị thẳng đứng, đặc biệt khi nhìn xuống (ví dụ: đọc sách, đi xuống cầu thang). Để bù trừ cho việc mất khả năng xoay trong của mắt phải, bệnh nhân có xu hướng nghiêng đầu sang bên đối diện (bên trái).
+Câu 41. Thần kinh ròng rọc (IV) đi vào ổ mắt qua khe ổ mắt trên, ở vị trí nào so với vòng gân chung?
+A. Ở trong vòng gân chung
+B. Ở trên và ngoài vòng gân chung
+C. Ở dưới vòng gân chung
+D. Xuyên qua vòng gân chung
+E. Không liên quan đến vòng gân chung
+Đáp án: B
+Giải thích: Thần kinh ròng rọc (IV) đi vào ổ mắt qua khe ổ mắt trên nhưng nằm ở phía trên và bên ngoài vòng gân chung của các cơ thẳng, cùng với thần kinh lệ và thần kinh trán.
+Câu 42. Thần kinh giạng (VI) chi phối cho cơ nào?
+A. Cơ thẳng trong
+B. Cơ thẳng trên
+C. Cơ thẳng dưới
+D. Cơ thẳng ngoài
+E. Cơ chéo trên
+Đáp án: D
+Giải thích: Thần kinh giạng (VI) chỉ chi phối cho một cơ ngoài nhãn cầu duy nhất là cơ thẳng ngoài, cơ có chức năng đưa mắt ra ngoài (giạng).
+Câu 43. Một bệnh nhân không thể liếc mắt trái ra ngoài và bị song thị ngang khi nhìn sang trái. Đây là dấu hiệu của liệt thần kinh nào?
+A. Thần kinh III trái
+B. Thần kinh IV trái
+C. Thần kinh VI trái
+D. Thần kinh III phải
+E. Thần kinh VI phải
+Đáp án: C
+Giải thích: Không thể liếc mắt ra ngoài (giạng) là dấu hiệu kinh điển của liệt cơ thẳng ngoài, được chi phối bởi thần kinh giạng (VI). Nếu triệu chứng ở mắt trái, đó là liệt thần kinh VI bên trái.
+Câu 44. Tại sao thần kinh giạng (VI) dễ bị tổn thương khi có tăng áp lực nội sọ?
+A. Vì nó có đường kính nhỏ nhất.
+B. Vì nó có đường đi dài trong sọ trên dốc nền và có thể bị kéo giãn.
+C. Vì nó không được bao bọc bởi màng não.
+D. Vì nó thoát ra ở mặt sau thân não.
+E. Vì nó nằm sát xương đá.
+Đáp án: B
+Giải thích: Thần kinh VI có một đoạn đường đi nội sọ dài, chạy lên trên giữa cầu não và dốc nền. Khi có tăng áp lực nội sọ làm thân não bị đẩy xuống dưới, đoạn thần kinh này rất dễ bị kéo giãn và tổn thương.
+Câu 45. Nhân thần kinh giạng (VI) có một đặc điểm giải phẫu liên quan mật thiết với thần kinh nào khác?
+A. Các sợi thần kinh thị giác (II) chạy ngang qua nó.
+B. Các sợi thần kinh mặt (VII) chạy vòng quanh nó.
+C. Nó nhận sợi trực tiếp từ thần kinh sinh ba (V).
+D. Nó nằm ngay cạnh nhân thần kinh hạ thiệt (XII).
+E. Nó hợp nhất với nhân thần kinh ròng rọc (IV).
+Đáp án: B
+Giải thích: Các sợi của thần kinh mặt (VII) sau khi xuất phát từ nhân của nó sẽ chạy về phía sau, vòng quanh nhân thần kinh giạng (VI), tạo nên một chỗ lồi trên sàn não thất bốn gọi là gò thần kinh mặt, trước khi thoát ra khỏi thân não.
+Câu 46. Một bệnh nhân nhập viện vì nhiễm trùng xoang hang. Ngoài liệt vận nhãn, bệnh nhân còn có thể có triệu chứng nào khác?
+A. Mất vị giác 2/3 trước lưỡi
+B. Mất cảm giác vùng trán và má
+C. Yếu cơ nhai
+D. Ù tai và chóng mặt
+E. Khàn tiếng
+Đáp án: B
+Giải thích: Xoang hang chứa các thần kinh III, IV, VI, và các nhánh mắt (V1) và hàm trên (V2) của thần kinh sinh ba. Do đó, một hội chứng xoang hang sẽ gây liệt vận nhãn (tổn thương III, IV, VI) và mất cảm giác ở vùng da do V1 (trán, mắt) và V2 (má, hàm trên) chi phối.
+Câu 47. Cấu trúc nào sau đây đi vào ổ mắt qua khe ổ mắt trên và BÊN TRONG vòng gân chung?
+A. Thần kinh lệ
+B. Thần kinh trán
+C. Thần kinh ròng rọc (IV)
+D. Nhánh trên của thần kinh vận nhãn (III)
+E. Tĩnh mạch mắt trên
+Đáp án: D
+Giải thích: Các cấu trúc đi vào ổ mắt qua khe ổ mắt trên và bên trong vòng gân chung bao gồm: nhánh trên và dưới của thần kinh III, thần kinh mũi mi (nhánh của V1), và thần kinh VI. Các thần kinh lệ, trán (nhánh của V1) và thần kinh IV đi qua khe ổ mắt trên nhưng ở bên ngoài vòng gân.
+Câu 48. Chức năng của các nơron liên hợp trong nhân thần kinh giạng (VI) là gì?
+A. Gửi tín hiệu đến vỏ não
+B. Kết nối với tiểu não để điều hòa thăng bằng
+C. Bắt chéo và đi lên trong bó dọc giữa để kết nối với nhân cơ thẳng trong của thần kinh III đối bên
+D. Gửi tín hiệu ức chế đến cơ đối vận
+E. Tiếp nhận thông tin cảm giác đau
+Đáp án: C
+Giải thích: Nhân thần kinh VI chứa các nơron vận động (chi phối cơ thẳng ngoài) và các nơron liên hợp. Sợi trục từ các nơron liên hợp này bắt chéo đường giữa và đi lên trong bó dọc giữa (MLF) để kích thích dưới nhân cơ thẳng trong của nhân thần kinh III bên đối diện. Điều này đảm bảo khi một mắt liếc ra ngoài, mắt kia sẽ liếc vào trong một cách phối hợp (cử động liếc ngang).
+Câu 49. Một bệnh nhân bị tổn thương bó dọc giữa (MLF) bên phải. Dấu hiệu lâm sàng sẽ là gì khi yêu cầu bệnh nhân nhìn sang trái?
+A. Mắt trái không thể liếc ra ngoài.
+B. Mắt phải không thể liếc vào trong, mắt trái giật nhãn cầu.
+C. Cả hai mắt đều không thể liếc lên trên.
+D. Mắt phải không thể liếc ra ngoài.
+E. Mắt trái không thể liếc vào trong, mắt phải giật nhãn cầu.
+Đáp án: B
+Giải thích: Khi nhìn sang trái, tín hiệu từ trung tâm liếc ngang ở cầu não trái sẽ đi đến nhân TK VI trái (để liếc mắt trái ra ngoài) và qua MLF phải để đến nhân TK III phải (để liếc mắt phải vào trong). Nếu MLF phải bị tổn thương, mắt phải sẽ không thể liếc vào trong. Mắt trái vẫn liếc ra ngoài được nhưng thường có rung giật nhãn cầu do nỗ lực điều khiển quá mức.
+Câu 50. Thần kinh nào sau đây có liên quan mật thiết với động mạch cảnh trong khi nó đi trong xoang hang?
+A. Thần kinh III
+B. Thần kinh IV
+C. Thần kinh V1
+D. Thần kinh V2
+E. Thần kinh VI
+Đáp án: E
+Giải thích: Trong xoang hang, thần kinh VI chạy trong lòng xoang, nằm ngay cạnh bên động mạch cảnh trong. Các thần kinh khác (III, IV, V1, V2) nằm ở thành ngoài của xoang. Mối liên quan gần gũi này làm cho thần kinh VI dễ bị tổn thương do phình mạch hoặc bóc tách động mạch cảnh trong đoạn xoang hang.
+Thần kinh VIII (Tiền đình - Ốc tai)
+Câu 51. Thần kinh tiền đình ốc tai (VIII) bao gồm hai phần chức năng riêng biệt là:
+A. Thần kinh thính giác và thần kinh vị giác
+B. Thần kinh ốc tai (thính giác) và thần kinh tiền đình (thăng bằng)
+C. Thần kinh vận nhãn và thần kinh thăng bằng
+D. Thần kinh cảm giác mặt và thần kinh thính giác
+E. Thần kinh vận động lưỡi và thần kinh vị giác
+Đáp án: B
+Giải thích: Thần kinh VIII bao gồm hai phần riêng biệt: thần kinh ốc tai dẫn truyền thông tin thính giác từ ốc tai, và thần kinh tiền đình dẫn truyền thông tin về vị trí và chuyển động của đầu từ bộ máy tiền đình (soan nang, cầu nang, các ống bán khuyên).
+Câu 52. Hạch nguyên ủy của thần kinh ốc tai có tên là gì và nằm ở đâu?
+A. Hạch tiền đình, nằm ở đáy ống tai trong
+B. Hạch gối, nằm trong ống thần kinh mặt
+C. Hạch xoắn ốc tai, nằm trong trụ ốc tai
+D. Hạch sinh ba, nằm trong hố sọ giữa
+E. Hạch tai, nằm dưới lỗ bầu dục
+Đáp án: C
+Giải thích: Nguyên ủy của các sợi thần kinh ốc tai là các nơron hai cực nằm ở hạch xoắn ốc tai, nằm cuộn xoắn trong ống xoắn của trụ ốc tai.
+Câu 53. Thần kinh tiền đình ốc tai (VIII) đi vào thân não ở đâu?
+A. Hố gian cuống
+B. Mặt sau trung não
+C. Rãnh hành-cầu, tại góc cầu-tiểu não
+D. Rãnh trước trám hành
+E. Rãnh sau trám hành
+Đáp án: C
+Giải thích: Thần kinh VIII rời khỏi mặt trước thân não ở rãnh hành-cầu, trong một vùng gọi là góc cầu-tiểu não, ở ngoài so với thần kinh VII.
+Câu 54. Một bệnh nhân bị u bao dây thần kinh tiền đình ở góc cầu-tiểu não trái. Triệu chứng nào sau đây có khả năng xuất hiện SỚM NHẤT?
+A. Yếu cơ mặt trái
+B. Mất cảm giác nửa mặt trái
+C. Nghe kém và ù tai bên trái
+D. Yếu lưỡi bên trái
+E. Mất vị giác
+Đáp án: C
+Giải thích: U bao dây thần kinh tiền đình thường xuất phát từ phần tiền đình của thần kinh VIII. Do đó, các triệu chứng sớm nhất liên quan đến chức năng của thần kinh VIII, bao gồm nghe kém (do chèn ép phần ốc tai), ù tai và chóng mặt (do ảnh hưởng phần tiền đình). Khi khối u lớn lên, nó sẽ chèn ép các cấu trúc lân cận như thần kinh VII (gây yếu mặt) và thần kinh V (gây tê mặt).
+Câu 55. Các sợi từ thần kinh tiền đình chủ yếu tận cùng ở đâu?
+A. Các nhân ốc tai
+B. Các nhân tiền đình ở cầu não và hành não
+C. Thể gối trong
+D. Gò dưới
+E. Vỏ não thính giác
+Đáp án: B
+Giải thích: Các nhánh trục của nơron trong hạch tiền đình tạo nên thần kinh tiền đình, đi vào thân não và tận cùng ở phức hợp nhân tiền đình (bao gồm 4 nhân: trên, dưới, trong, ngoài). Một số sợi đi thẳng tới tiểu não.
+Câu 56. Thông tin từ các nhân tiền đình được gửi đến các cấu trúc nào sau đây để duy trì thăng bằng và phối hợp cử động mắt-đầu?
+A. Chỉ đến vỏ não
+B. Chỉ đến tủy sống
+C. Chỉ đến tiểu não
+D. Đến tủy sống, tiểu não, và các nhân vận nhãn (III, IV, VI)
+E. Chỉ đến các nhân vận nhãn
+Đáp án: D
+Giải thích: Các nhân tiền đình có các đường liên hệ rộng rãi: (1) tới tủy sống qua dải tiền đình-tủy để điều chỉnh trương lực cơ; (2) tới tiểu não để phối hợp vận động; (3) tới các nhân thần kinh III, IV, VI qua bó dọc giữa để phối hợp cử động đầu và mắt (phản xạ tiền đình-mắt).
+Câu 57. Thần kinh tiền đình ốc tai (VIII) đi cùng với thần kinh nào trong ống tai trong?
+A. Thần kinh V (Sinh ba)
+B. Thần kinh VII (Mặt)
+C. Thần kinh IX (Lưỡi hầu)
+D. Thần kinh X (Lang thang)
+E. Thần kinh XII (Hạ thiệt)
+Đáp án: B
+Giải thích: Thần kinh VIII chạy sang bên trong hố sọ sau và đi vào ống tai trong cùng với thần kinh mặt (VII) và động mạch mê đạo.
+Câu 58. Đường dẫn truyền thính giác từ ốc tai lên vỏ não có một đặc điểm quan trọng là:
+A. Hoàn toàn bắt chéo sang bên đối diện
+B. Hoàn toàn đi cùng bên
+C. Có sự đại diện của cả hai tai ở cả hai bên bán cầu não
+D. Bỏ qua đồi thị
+E. Tận cùng ở thùy chẩm
+Đáp án: C
+Giải thích: Đường dẫn truyền thính giác phức tạp và có nhiều điểm bắt chéo. Các sợi từ các nhân ốc tai đi lên trong liềm bên, và mỗi liềm bên chứa sợi từ cả hai bên. Do đó, thông tin từ mỗi tai được xử lý ở cả hai bán cầu đại não. Điều này giải thích tại sao tổn thương vỏ não thính giác một bên không gây điếc hoàn toàn.
+Câu 59. Cấu trúc nào trong tai trong cảm nhận gia tốc thẳng (ví dụ khi đi thang máy)?
+A. Các ống bán khuyên
+B. Soan nang và cầu nang
+C. Ốc tai
+D. Cơ quan Corti
+E. Màng nhĩ
+Đáp án: B
+Giải thích: Thần kinh tiền đình nhận thông tin từ các cấu trúc khác nhau. Các ống bán khuyên cảm nhận gia tốc góc (chuyển động quay của đầu). Soan nang và cầu nang chứa các vết cảm nhận gia tốc thẳng và vị trí của đầu so với trọng lực.
+Câu 60. Thần kinh tiền đình ốc tai (VIII) có đoạn ngoài sọ không?
+A. Có, một đoạn rất dài ở cổ
+B. Có, một đoạn ngắn ở mặt
+C. Không, vì nó xuất phát và tận cùng trong các cấu trúc của tai trong và thân não
+D. Có, nó phân nhánh trong tuyến mang tai
+E. Có, nó đi đến lưỡi
+Đáp án: C
+Giải thích: Thần kinh VIII là một ngoại lệ so với hầu hết các dây thần kinh sọ khác vì nó không có đoạn ngoài sọ. Nó xuất phát từ các cơ quan cảm thụ trong tai trong (nằm trong xương đá) và đi thẳng vào hộp sọ qua ống tai trong để đến thân não.
+Câu 61. Thể gối trong của đồi thị là trạm chuyển tiếp cho đường dẫn truyền nào?
+A. Thị giác
+B. Thính giác
+C. Vị giác
+D. Khứu giác
+E. Cảm giác thân thể
+Đáp án: B
+Giải thích: Các sợi của đường dẫn truyền thính giác sau khi đi qua các trạm ở thân não và trung não (gò dưới) sẽ synap tại thể gối trong của đồi thị. Từ đây, nơron chặng cuối sẽ phóng chiếu lên vùng vỏ thính giác ở thùy thái dương.
+Câu 62. Trong ống tai trong, vị trí tương đối của thần kinh VII, thần kinh ốc tai và thần kinh tiền đình là gì?
+A. Thần kinh VII ở dưới, thần kinh ốc tai ở trước, thần kinh tiền đình ở sau.
+B. Thần kinh VII ở trên, thần kinh ốc tai ở trước-dưới, thần kinh tiền đình ở sau-dưới.
+C. Thần kinh VII ở sau, thần kinh ốc tai ở trên, thần kinh tiền đình ở trước.
+D. Cả ba nằm chồng lên nhau theo thứ tự VII, VIII, IX.
+E. Vị trí của chúng thay đổi ngẫu nhiên.
+Đáp án: B
+Giải thích: Trong ống tai trong, các dây thần kinh có một sự sắp xếp tương đối ổn định. Thần kinh mặt (VII) nằm ở phía trên-trước. Thần kinh ốc tai nằm ở phía trước-dưới. Thần kinh tiền đình nằm ở phía sau.
+Câu 63. Các sợi thần kinh ốc tai loại I chủ yếu synap với loại tế bào nào trong cơ quan Corti?
+A. Tế bào lông ngoài
+B. Tế bào lông trong
+C. Tế bào chống đỡ
+D. Tế bào trụ
+E. Tế bào Hensen
+Đáp án: B
+Giải thích: 90-95% tế bào hạch xoắn là tế bào loại I. Các nhánh ngoại vi của chúng không phân nhánh và synap với các tế bào lông trong. Mối liên hệ này có độ trung thực cao, đóng vai trò chính trong việc mã hóa thông tin âm thanh.
+Câu 64. Tổn thương nhân ốc tai sau sẽ ảnh hưởng đến chức năng nào?
+A. Cảm nhận thăng bằng
+B. Cảm nhận vị giác
+C. Xử lý thông tin thính giác
+D. Cử động mắt
+E. Tiết nước bọt
+Đáp án: C
+Giải thích: Các nhân ốc tai (trước và sau) là các nhân tận của thần kinh ốc tai. Chúng là trạm xử lý đầu tiên của thông tin thính giác trong hệ thần kinh trung ương. Tổn thương các nhân này sẽ gây ra nghe kém hoặc điếc trung ương.
+Câu 65. Phản xạ tiền đình - mắt có chức năng gì?
+A. Giúp giữ thăng bằng khi đứng yên
+B. Giúp duy trì hình ảnh ổn định trên võng mạc khi đầu di chuyển
+C. Giúp định hướng âm thanh trong không gian
+D. Giúp điều chỉnh huyết áp khi thay đổi tư thế
+E. Giúp co đồng tử khi có ánh sáng mạnh
+Đáp án: B
+Giải thích: Phản xạ tiền đình-mắt là một phản xạ quan trọng, sử dụng thông tin từ hệ tiền đình (về chuyển động của đầu) để điều khiển các cơ vận nhãn, làm cho mắt di chuyển ngược chiều với đầu. Điều này giúp giữ cho hình ảnh của vật thể được nhìn cố định trên võng mạc, đảm bảo tầm nhìn rõ nét khi chúng ta di chuyển.
+Câu 66. Một bệnh nhân bị tổn thương rễ vận động của thần kinh III bên phải, nhưng nhân Edinger-Westphal và các sợi đối giao cảm không bị ảnh hưởng. Dấu hiệu nào sau đây sẽ xuất hiện?
+A. Chỉ có giãn đồng tử phải.
+B. Chỉ có sụp mi và lác ngoài bên phải.
+C. Liệt vận nhãn hoàn toàn và giãn đồng tử phải.
+D. Không có triệu chứng nào.
+E. Chỉ có mất khả năng điều tiết.
+Đáp án: B
+Giải thích: Rễ vận động của thần kinh III chứa các sợi vận động cơ vân chi phối cơ nâng mi và các cơ thẳng (trừ cơ thẳng ngoài), cơ chéo dưới. Tổn thương riêng rễ này sẽ gây sụp mi và lác "xuống dưới và ra ngoài". Vì nhân Edinger-Westphal và các sợi đối giao cảm không bị ảnh hưởng, chức năng đồng tử và điều tiết sẽ bình thường.
+Câu 67. Khi đi giữa động mạch tiểu não trên và động mạch não sau, dây thần kinh nào có nguy cơ bị chèn ép bởi phình mạch ở các động mạch này?
+A. Thần kinh II
+B. Thần kinh III
+C. Thần kinh IV
+D. Thần kinh V
+E. Thần kinh VI
+Đáp án: B
+Giải thích: Sau khi thoát ra khỏi trung não, thần kinh vận nhãn (III) đi ra trước, kẹp giữa động mạch tiểu não trên và động mạch não sau. Vị trí này làm nó dễ bị chèn ép bởi phình động mạch ở một trong hai mạch máu này, gây ra liệt thần kinh III.
+Câu 68. Nhân thần kinh ròng rọc (IV) nằm ở ngang mức cấu trúc nào của trung não?
+A. Gò trên
+B. Gò dưới
+C. Nhân đỏ
+D. Chất đen
+E. Cống trung não
+Đáp án: B
+Giải thích: Nhân thần kinh ròng rọc nằm trong chất xám của trung não, ngang mức với phần trên của gò dưới.
+Câu 69. Cử động nào của mắt được kiểm tra để đánh giá chức năng của cơ chéo trên (thần kinh IV)?
+A. Liếc lên trên và ra ngoài
+B. Liếc vào trong
+C. Liếc ra ngoài
+D. Liếc xuống dưới và vào trong
+E. Liếc thẳng lên trên
+Đáp án: D
+Giải thích: Cơ chéo trên có chức năng chính là đưa mắt xuống dưới, giạng và xoay trong. Tuy nhiên, tác dụng đưa mắt xuống dưới của nó là mạnh nhất khi mắt đã ở vị trí khép. Do đó, để kiểm tra chức năng của cơ này, bác sĩ thường yêu cầu bệnh nhân nhìn vào trong rồi nhìn xuống dưới.
+Câu 70. Thần kinh nào đi vào ổ mắt qua khe ổ mắt trên nhưng KHÔNG đi qua vòng gân chung?
+A. Thần kinh III, IV, VI
+B. Thần kinh lệ, trán, ròng rọc (IV)
+C. Thần kinh III, mũi mi, VI
+D. Thần kinh lệ, trán, VI
+E. Chỉ có thần kinh IV
+Đáp án: B
+Giải thích: Các cấu trúc đi vào ổ mắt qua khe ổ mắt trên nhưng nằm ngoài vòng gân chung bao gồm: thần kinh lệ, thần kinh trán (cả hai là nhánh của V1), và thần kinh ròng rọc (IV). Tĩnh mạch mắt trên cũng thường đi qua vị trí này.
+Câu 71. Gò thần kinh mặt ở sàn não thất IV được tạo ra bởi cấu trúc nào?
+A. Nhân thần kinh mặt
+B. Các sợi của thần kinh mặt chạy vòng quanh nhân thần kinh giạng (VI)
+C. Nhân thần kinh giạng
+D. Các sợi của thần kinh giạng chạy vòng quanh nhân thần kinh mặt
+E. Nhân tiền đình
+Đáp án: B
+Giải thích: Gò thần kinh mặt không phải do nhân thần kinh mặt tạo ra trực tiếp. Thay vào đó, nó được tạo ra bởi các sợi từ nhân thần kinh mặt chạy ra sau và vòng quanh nhân thần kinh giạng (VI) trước khi đi ra trước để thoát ra khỏi thân não.
+Câu 72. Một bệnh nhân bị gãy phần đá xương thái dương. Dây thần kinh nào có nguy cơ bị tổn thương chọn lọc cao do vị trí giải phẫu của nó?
+A. Thần kinh III
+B. Thần kinh V
+C. Thần kinh VI
+D. Thần kinh IX
+E. Thần kinh XII
+Đáp án: C
+Giải thích: Thần kinh giạng (VI) sau khi rời thân não có một đoạn chạy lên trên, sau đó bẻ một góc nhọn để đi ra trước qua đỉnh xương đá và vào xoang hang. Đoạn đường đi này làm nó dễ bị tổn thương trong các trường hợp gãy phần đá xương thái dương.
+Câu 73. Các sợi trục của nơron trong hạch tiền đình là loại nơron nào?
+A. Đơn cực
+B. Hai cực
+C. Đa cực
+D. Không có sợi trục
+E. Tế bào hình tháp
+Đáp án: B
+Giải thích: Các nơron trong cả hạch tiền đình và hạch xoắn ốc tai là các nơron hai cực. Nhánh ngoại vi của chúng đi đến các cơ quan cảm thụ ở tai trong, và nhánh trung ương tạo thành thần kinh VIII đi vào thân não.
+Câu 74. Tia thính giác là các sợi nối từ đâu đến đâu?
+A. Từ nhân ốc tai đến gò dưới
+B. Từ gò dưới đến thể gối trong
+C. Từ thể gối trong đến vỏ não thính giác
+D. Từ hạch xoắn đến nhân ốc tai
+E. Từ vỏ não thính giác đến tai trong
+Đáp án: C
+Giải thích: Tia thính giác của bao trong là chặng cuối cùng của đường dẫn truyền thính giác, bao gồm các sợi phóng chiếu từ thể gối trong của đồi thị đến vùng vỏ thính giác ở hồi thái dương trên.
+Câu 75. Thần kinh nào sau đây đi qua góc cầu-tiểu não?
+A. Chỉ có thần kinh VIII
+B. Thần kinh VII và VIII
+C. Thần kinh V, VII, và VIII
+D. Thần kinh VII, VIII, IX, và X
+E. Tất cả các dây thần kinh sọ
+Đáp án: B
+Giải thích: Góc cầu-tiểu não là một khoang nhỏ nơi thân não gặp tiểu não. Các cấu trúc chính đi qua đây là thần kinh mặt (VII) và thần kinh tiền đình-ốc tai (VIII). Thần kinh V cũng ở gần đó phía trên, và các thần kinh IX, X, XI ở phía dưới.
+Câu 76. Một bệnh nhân bị mù hoàn toàn mắt phải. Tổn thương có khả năng nhất nằm ở đâu?
+A. Giao thoa thị giác
+B. Dải thị giác trái
+C. Thần kinh thị giác phải
+D. Vỏ não thị giác trái
+E. Tia thị giác phải
+Đáp án: C
+Giải thích: Tổn thương hoàn toàn thần kinh thị giác phải (trước giao thoa thị giác) sẽ ngăn chặn tất cả thông tin thị giác từ mắt phải đến não, gây ra mù hoàn toàn ở mắt đó. Các tổn thương sau giao thoa sẽ gây ra các kiểu bán manh ở cả hai mắt.
+Câu 77. Hạch mi nhận các sợi thần kinh từ những nguồn nào?
+A. Chỉ có sợi đối giao cảm từ thần kinh III
+B. Chỉ có sợi cảm giác từ thần kinh V1
+C. Chỉ có sợi giao cảm từ đám rối cảnh
+D. Cả ba loại: đối giao cảm (TK III), cảm giác (TK V1), và giao cảm
+E. Chỉ có sợi đối giao cảm từ thần kinh VII
+Đáp án: D
+Giải thích: Hạch mi là một trạm nối phức tạp. Nó nhận: (1) Rễ đối giao cảm từ thần kinh III (để synap), (2) Rễ cảm giác từ thần kinh mũi mi (nhánh của V1, các sợi đi qua không synap), và (3) Rễ giao cảm từ đám rối quanh động mạch cảnh trong (các sợi đi qua không synap).
+Câu 78. Chức năng của cơ thể mi, được chi phối bởi các sợi đối giao cảm của thần kinh III, là gì?
+A. Co đồng tử
+B. Giãn đồng tử
+C. Thay đổi độ cong của thủy tinh thể để điều tiết (nhìn gần)
+D. Nâng mi mắt trên
+E. Tiết nước mắt
+Đáp án: C
+Giải thích: Khi cơ thể mi co lại, các dây chằng treo thủy tinh thể sẽ chùng xuống, làm thủy tinh thể phồng lên, tăng độ hội tụ. Quá trình này được gọi là điều tiết, giúp mắt tập trung vào các vật ở gần. Cơ thắt đồng tử, cũng do TK III chi phối, gây co đồng tử.
+Câu 79. Nhân thần kinh vận nhãn (III) nhận các sợi đến từ đâu để thực hiện các cử động mắt theo ý muốn và phản xạ?
+A. Chỉ từ vỏ đại não
+B. Chỉ từ tiểu não
+C. Từ vỏ đại não, gò trên, các nhân tiền đình, và các nhân vận nhãn khác
+D. Chỉ từ các nhân tiền đình
+E. Chỉ từ hạ đồi
+Đáp án: C
+Giải thích: Phức hợp nhân thần kinh vận nhãn nhận các sợi đến từ nhiều nguồn để điều khiển các loại cử động mắt khác nhau: từ vỏ đại não (vùng mắt trán) cho các cử động theo ý muốn; từ gò trên cho các phản xạ theo dõi thị giác; và từ các nhân tiền đình, nhân TK IV và VI qua bó dọc giữa để phối hợp các cử động mắt.
+Câu 80. Mất phản xạ giác mạc một bên có thể do tổn thương nhánh nào của thần kinh sọ?
+A. Nhánh cảm giác là thần kinh trán (V1), nhánh vận động là thần kinh mặt (VII)
+B. Nhánh cảm giác là thần kinh mũi mi (V1), nhánh vận động là thần kinh mặt (VII)
+C. Nhánh cảm giác là thần kinh hàm trên (V2), nhánh vận động là thần kinh vận nhãn (III)
+D. Nhánh cảm giác là thần kinh mặt (VII), nhánh vận động là thần kinh sinh ba (V)
+E. Nhánh cảm giác là thần kinh thị giác (II), nhánh vận động là thần kinh vận nhãn (III)
+Đáp án: B
+Giải thích: Phản xạ giác mạc có cung phản xạ gồm hai dây thần kinh. Nhánh đi vào (cảm giác) là các sợi cảm giác đau từ giác mạc, đi theo các thần kinh mi dài và thần kinh mũi mi (nhánh của V1). Nhánh đi ra (vận động) là thần kinh mặt (VII), gây ra cử động nhắm mắt (co cơ vòng mắt).
+Phần III: Các Dây Thần Kinh Hỗn Hợp Lớn
+Thần kinh V (Sinh ba)
+Câu 81. Thần kinh sinh ba (V) có bao nhiêu nhánh chính và đó là những nhánh nào?
+A. 2 nhánh: Mắt và Hàm trên
+B. 3 nhánh: Mắt, Hàm trên, và Hàm dưới
+C. 3 nhánh: Trán, Lệ, và Mũi mi
+D. 4 nhánh: Mắt, Hàm trên, Hàm dưới, và Vận động
+E. 2 nhánh: Cảm giác và Vận động
+Đáp án: B
+Giải thích: Thần kinh sinh ba (V) có một rễ cảm giác lớn và một rễ vận động nhỏ. Từ hạch sinh ba, rễ cảm giác chia thành ba nhánh chính (hay ba phần): thần kinh mắt (V1), thần kinh hàm trên (V2), và phần cảm giác của thần kinh hàm dưới (V3). Rễ vận động hợp nhất với nhánh hàm dưới.
+Câu 82. Hạch sinh ba (hạch Gasser) nằm ở đâu?
+A. Trong xoang hang
+B. Trong hố dưới thái dương
+C. Trong một ngách của màng não cứng trên đỉnh phần đá xương thái dương
+D. Trong ống tai trong
+E. Ngay dưới lỗ bầu dục
+Đáp án: C
+Giải thích: Hạch sinh ba chiếm một ngách của màng não cứng gọi là túi Meckel (hay ổ thần kinh sinh ba), nằm trên ấn sinh ba ở gần đỉnh phần đá của xương thái dương.
+Câu 83. Nhánh nào của thần kinh sinh ba (V) là nhánh hỗn hợp (chứa cả sợi cảm giác và vận động)?
+A. Thần kinh mắt (V1)
+B. Thần kinh hàm trên (V2)
+C. Thần kinh hàm dưới (V3)
+D. Thần kinh trán
+E. Thần kinh dưới ổ mắt
+Đáp án: C
+Giải thích: Thần kinh mắt (V1) và thần kinh hàm trên (V2) là các nhánh thuần cảm giác. Rễ vận động nhỏ của thần kinh V đi dưới hạch sinh ba và hợp nhất với thần kinh hàm dưới (V3) ngay sau khi nó đi qua lỗ bầu dục, làm cho V3 trở thành một nhánh hỗn hợp.
+Câu 84. Các cơ nào sau đây được chi phối bởi thần kinh hàm dưới (V3)?
+A. Các cơ biểu hiện nét mặt
+B. Các cơ nhai (cơ cắn, thái dương, chân bướm trong, chân bướm ngoài)
+C. Các cơ của lưỡi
+D. Các cơ của hầu
+E. Các cơ ngoài nhãn cầu
+Đáp án: B
+Giải thích: Phần vận động của thần kinh hàm dưới (V3) chi phối cho các cơ nhai, cũng như cơ hàm móng, bụng trước cơ hai bụng, cơ căng màng nhĩ và cơ căng màn khẩu cái.
+Câu 85. Thần kinh mắt (V1) rời hộp sọ qua lỗ nào?
+A. Lỗ tròn
+B. Lỗ bầu dục
+C. Khe ổ mắt trên
+D. Ống thị giác
+E. Lỗ rách
+Đáp án: C
+Giải thích: Thần kinh mắt (V1) và ba nhánh chính của nó (lệ, trán, mũi mi) đi vào ổ mắt qua khe ổ mắt trên.
+Câu 86. Thần kinh hàm trên (V2) rời hộp sọ qua lỗ nào?
+A. Lỗ tròn
+B. Lỗ bầu dục
+C. Khe ổ mắt trên
+D. Lỗ gai
+E. Lỗ tĩnh mạch cảnh
+Đáp án: A
+Giải thích: Thần kinh hàm trên (V2) chạy qua thành ngoài xoang hang rồi rời khỏi sọ qua lỗ tròn (foramen rotundum) để đi vào hố chân bướm khẩu cái.
+Câu 87. Thần kinh hàm dưới (V3) rời hộp sọ qua lỗ nào?
+A. Lỗ tròn
+B. Lỗ bầu dục
+C. Khe ổ mắt trên
+D. Lỗ trâm chũm
+E. Ống thần kinh hạ thiệt
+Đáp án: B
+Giải thích: Thần kinh hàm dưới (V3), bao gồm cả rễ cảm giác và rễ vận động, đi ra khỏi hộp sọ qua lỗ bầu dục để vào hố dưới thái dương.
+Câu 88. Một bệnh nhân bị đau dữ dội, như điện giật, từng cơn ở vùng má, môi trên và cánh mũi bên phải. Đây là triệu chứng điển hình của đau dây thần kinh nào?
+A. Đau dây thần kinh V1
+B. Đau dây thần kinh V2
+C. Đau dây thần kinh V3
+D. Đau dây thần kinh VII
+E. Đau dây thần kinh IX
+Đáp án: B
+Giải thích: Vùng da giữa mặt, bao gồm môi trên, cánh mũi, mí dưới và gò má, được chi phối cảm giác bởi thần kinh hàm trên (V2). Cơn đau kịch phát, dữ dội trong vùng phân bố của một nhánh thần kinh sinh ba là đặc điểm của chứng đau dây thần kinh sinh ba.
+Câu 89. Nhánh nào của thần kinh mắt (V1) mang các sợi cảm giác cho giác mạc?
+A. Thần kinh lệ
+B. Thần kinh trán
+C. Thần kinh mũi mi (qua các thần kinh mi dài)
+D. Thần kinh trên ổ mắt
+E. Thần kinh trên ròng rọc
+Đáp án: C
+Giải thích: Thần kinh mũi mi tách ra các nhánh mi dài đi thẳng tới nhãn cầu, mang các sợi cảm giác từ giác mạc, thể mi và mống mắt. Nó cũng có nhánh nối với hạch mi, từ đó các thần kinh mi ngắn cũng mang sợi cảm giác đến nhãn cầu.
+Câu 90. Thần kinh nào sau đây KHÔNG phải là nhánh của thần kinh hàm dưới (V3)?
+A. Thần kinh tai thái dương
+B. Thần kinh lưỡi
+C. Thần kinh huyệt răng dưới
+D. Thần kinh dưới ổ mắt
+E. Thần kinh má
+Đáp án: D
+Giải thích: Thần kinh dưới ổ mắt là nhánh tận của thần kinh hàm trên (V2). Các thần kinh tai thái dương, lưỡi, huyệt răng dưới và má đều là các nhánh quan trọng của thần kinh hàm dưới (V3).
+Câu 91. Thần kinh lưỡi (nhánh của V3) chịu trách nhiệm cho loại cảm giác nào ở 2/3 trước lưỡi?
+A. Chỉ có vị giác
+B. Chỉ có cảm giác thân thể (đau, nhiệt, xúc giác)
+C. Cả vị giác và cảm giác thân thể
+D. Chỉ có cảm giác bản thể
+E. Không có cảm giác nào
+Đáp án: B
+Giải thích: Thần kinh lưỡi tự nó chỉ chịu trách nhiệm cho cảm giác thân thể chung của 2/3 trước lưỡi, sàn miệng và lợi. Các sợi cảm giác vị giác cho vùng này thực chất thuộc về thần kinh mặt (VII) qua nhánh thừng nhĩ, nhưng chúng "đi nhờ" thần kinh lưỡi để đến đích.
+Câu 92. Một bệnh nhân bị gãy xương hàm dưới, tổn thương thần kinh huyệt răng dưới trong ống hàm dưới. Bệnh nhân sẽ bị mất cảm giác ở đâu?
+A. Toàn bộ lưỡi
+B. Da vùng thái dương
+C. Niêm mạc má
+D. Răng, lợi và da vùng cằm cùng bên
+E. Các răng hàm trên
+Đáp án: D
+Giải thích: Thần kinh huyệt răng dưới chạy trong ống hàm dưới, chi phối cảm giác cho tất cả các răng hàm dưới cùng bên. Nhánh tận của nó là thần kinh cằm, thoát ra qua lỗ cằm để chi phối cho da môi dưới và cằm. Do đó, tổn thương thần kinh này sẽ gây tê bì ở các vùng trên.
+Câu 93. Thần kinh nào đi qua tuyến mang tai nhưng KHÔNG chi phối cho tuyến này?
+A. Thần kinh IX (Lưỡi hầu)
+B. Thần kinh tai thái dương
+C. Thần kinh VII (Mặt)
+D. Thần kinh X (Lang thang)
+E. Đám rối giao cảm cổ
+Đáp án: C
+Giải thích: Thần kinh mặt (VII) sau khi ra khỏi lỗ trâm chũm sẽ chui vào và phân nhánh tận trong tuyến mang tai để chi phối các cơ mặt. Tuy nhiên, nó không chi phối cho chính tuyến mang tai. Tuyến mang tai được chi phối tiết dịch bởi các sợi đối giao cảm từ thần kinh lưỡi hầu (IX).
+Câu 94. Các sợi đối giao cảm chi phối cho tuyến lệ có nguồn gốc từ thần kinh nào và đi theo con đường nào?
+A. Nguồn gốc từ TK III, đi theo thần kinh lệ
+B. Nguồn gốc từ TK V, đi theo thần kinh gò má
+C. Nguồn gốc từ TK VII, synap ở hạch chân bướm khẩu cái, rồi đi theo TK V2 và V1 đến tuyến lệ
+D. Nguồn gốc từ TK IX, synap ở hạch tai, rồi đi theo thần kinh tai thái dương
+E. Nguồn gốc từ TK X, đi trực tiếp đến tuyến lệ
+Đáp án: C
+Giải thích: Đây là một ví dụ kinh điển về "hitchhiking". Các sợi đối giao cảm trước hạch bắt nguồn từ nhân lệ tỵ (thuộc phức hợp TK VII), đi theo thần kinh đá lớn đến hạch chân bướm khẩu cái và synap tại đây. Các sợi sau hạch sau đó đi "nhờ" thần kinh hàm trên (V2) và nhánh gò má của nó, rồi qua nhánh nối để gia nhập vào thần kinh lệ (nhánh của V1) và đến tuyến lệ.
+Câu 95. Hạch tai là hạch đối giao cảm của thần kinh nào, mặc dù nó nằm cạnh thần kinh V3?
+A. Thần kinh III
+B. Thần kinh V
+C. Thần kinh VII
+D. Thần kinh IX
+E. Thần kinh X
+Đáp án: D
+Giải thích: Hạch tai là hạch đối giao cảm ngoại vi của thần kinh lưỡi hầu (IX). Nó nhận các sợi đối giao cảm trước hạch từ nhân nước bọt dưới qua thần kinh đá bé. Các sợi sau hạch từ đây sẽ đi theo thần kinh tai thái dương (nhánh của V3) để chi phối cho tuyến mang tai.
+Câu 96. Thần kinh nào sau đây chi phối vận động cho cơ căng màng nhĩ?
+A. Thần kinh VII
+B. Thần kinh V3 (qua nhánh tới cơ chân bướm trong)
+C. Thần kinh VIII
+D. Thần kinh IX
+E. Thần kinh X
+Đáp án: B
+Giải thích: Thần kinh tới cơ chân bướm trong, một nhánh của thân thần kinh hàm dưới (V3), tách ra một hoặc hai nhánh nhỏ chạy qua hạch tai để cung cấp cho cơ căng màng nhĩ và cơ căng màn khẩu cái.
+Câu 97. Khi thực hiện phẫu thuật nhổ răng cối thứ ba (răng khôn) hàm dưới, thần kinh nào có nguy cơ bị tổn thương cao nhất do vị trí giải phẫu gần với chân răng?
+A. Thần kinh má
+B. Thần kinh lưỡi
+C. Thần kinh cằm
+D. Thần kinh huyệt răng trên
+E. Thần kinh tai thái dương
+Đáp án: B
+Giải thích: Thần kinh lưỡi chạy ở mặt trong xương hàm dưới, rất gần với vùng răng cối thứ ba. Nó thường nằm ngay dưới niêm mạc và có thể bị tổn thương trong quá trình phẫu thuật, dẫn đến tê bì và mất vị giác 2/3 trước lưỡi.
+Câu 98. Nhân cảm giác nào của thần kinh sinh ba (V) chịu trách nhiệm chính cho cảm giác đau và nhiệt?
+A. Nhân cảm giác chính
+B. Nhân tủy thần kinh sinh ba
+C. Nhân trung não thần kinh sinh ba
+D. Cả ba nhân trên
+E. Không có nhân nào
+Đáp án: B
+Giải thích: Phức hợp nhân cảm giác thần kinh V được phân chia chức năng. Các sợi cảm giác xúc giác tinh tế, áp lực và rung tận cùng ở nhân cảm giác chính. Các sợi cảm giác đau và nhiệt đi xuống tạo thành dải tủy thần kinh sinh ba và tận cùng ở nhân tủy thần kinh sinh ba.
+Câu 99. Nhân trung não thần kinh sinh ba có chức năng gì đặc biệt?
+A. Tiếp nhận cảm giác đau
+B. Tiếp nhận cảm giác vị giác
+C. Chứa thân của các nơron một cực cảm giác bản thể từ các cơ nhai
+D. Là nhân vận động cho các cơ nhai
+E. Tiếp nhận cảm giác từ màng não
+Đáp án: C
+Giải thích: Khác với các nhân cảm giác khác là nhân tận, nhân trung não thần kinh V chứa thân của các nơron cảm giác chặng một (giống như một hạch cảm giác nằm trong thân não). Các nơron này nhận cảm giác bản thể từ các cơ nhai và răng, đóng vai trò quan trọng trong phản xạ cắn.
+Câu 100. Thần kinh mũi khẩu cái là nhánh của thần kinh nào và chi phối cảm giác cho vùng nào?
+A. Nhánh của V1, chi phối vách mũi
+B. Nhánh của V2 (từ hạch chân bướm khẩu cái), chi phối phần sau vách mũi và phần trước khẩu cái cứng
+C. Nhánh của V3, chi phối sàn miệng
+D. Nhánh của V1, chi phối sống mũi
+E. Nhánh của V2, chi phối lợi hàm trên
+Đáp án: B
+Giải thích: Thần kinh mũi khẩu cái là một nhánh từ hạch chân bướm khẩu cái (mang sợi của V2). Nó đi qua lỗ bướm khẩu cái vào ổ mũi, chạy trên vách mũi rồi đi qua ống răng cửa để chi phối cho niêm mạc phần sau dưới vách mũi và phần trước của khẩu cái cứng ngay sau các răng cửa.
+Câu 101. Đám rối răng trên được tạo thành bởi sự tiếp nối của các thần kinh nào?
+A. Thần kinh huyệt răng trên sau, giữa và trước
+B. Thần kinh dưới ổ mắt và thần kinh gò má
+C. Thần kinh khẩu cái lớn và bé
+D. Thần kinh mũi mi và thần kinh lệ
+E. Các nhánh của thần kinh hàm dưới
+Đáp án: A
+Giải thích: Đám rối răng trên được hình thành bởi sự nối tiếp của các nhánh huyệt răng trên sau (từ thân V2), giữa (từ TK dưới ổ mắt), và trước (từ TK dưới ổ mắt). Từ đám rối này tách ra các nhánh chi phối cho tất cả các răng và lợi của hàm trên.
+Câu 102. Thần kinh tai thái dương (nhánh của V3) ôm quanh cấu trúc mạch máu nào?
+A. Động mạch cảnh trong
+B. Động mạch màng não giữa
+C. Động mạch hàm trên
+D. Tĩnh mạch sau hàm dưới
+E. Động mạch thái dương nông
+Đáp án: B
+Giải thích: Thần kinh tai thái dương thường có hai rễ ở nguyên ủy, và hai rễ này ôm quanh động mạch màng não giữa trước khi hợp lại thành một thân duy nhất.
+Câu 103. Một bệnh nhân bị liệt cơ cắn, cơ thái dương và cơ chân bướm bên phải. Bệnh nhân sẽ gặp khó khăn trong động tác nào?
+A. Nhắm mắt
+B. Mở miệng
+C. Cười
+D. Nhai và nghiến răng
+E. Nuốt
+Đáp án: D
+Giải thích: Các cơ cắn, thái dương, và chân bướm là các cơ nhai chính, được chi phối bởi thần kinh V3. Liệt các cơ này sẽ làm suy yếu nghiêm trọng hoặc mất khả năng nâng hàm dưới (ngậm miệng), đưa hàm sang bên và nghiến răng, tức là các động tác nhai.
+Câu 104. Thần kinh cơ hàm móng là nhánh của thần kinh nào?
+A. Thần kinh lưỡi
+B. Thần kinh huyệt răng dưới
+C. Thần kinh mặt
+D. Thần kinh lưỡi hầu
+E. Thần kinh hạ thiệt
+Đáp án: B
+Giải thích: Ngay trước khi đi vào ống hàm dưới, thần kinh huyệt răng dưới tách ra thần kinh cơ hàm móng. Nhánh này đi xuống để chi phối vận động cho cơ hàm móng và bụng trước của cơ hai bụng.
+Câu 105. Nhánh lều của thần kinh mắt (V1) chi phối cảm giác cho cấu trúc nào?
+A. Da vùng trán
+B. Niêm mạc xoang bướm
+C. Lều tiểu não
+D. Nhãn cầu
+E. Tuyến lệ
+Đáp án: C
+Giải thích: Trước khi chia thành ba nhánh tận, thần kinh mắt (V1) tách ra một nhánh bên là nhánh lều, quay ngược lại để chi phối cảm giác cho lều tiểu não (một phần của màng não cứng).
+Thần kinh VII (Mặt) và Thần kinh Trung gian
+Câu 106. Thần kinh mặt (VII) chi phối vận động cho nhóm cơ nào?
+A. Cơ nhai
+B. Cơ lưỡi
+C. Cơ hầu
+D. Cơ biểu hiện nét mặt (cơ bám da mặt)
+E. Cơ ngoài nhãn cầu
+Đáp án: D
+Giải thích: Chức năng vận động chính của thần kinh mặt là chi phối cho các cơ bám da mặt, giúp biểu hiện các sắc thái tình cảm (cười, cau mày, nhắm mắt,...), cùng với cơ bám da cổ, cơ bàn đạp, cơ trâm móng và bụng sau cơ hai bụng.
+Câu 107. Một bệnh nhân bị tổn thương nơron vận động trên (ví dụ: đột quỵ vỏ não) ảnh hưởng đến vùng chi phối của thần kinh mặt. Dấu hiệu lâm sàng sẽ là gì?
+A. Liệt hoàn toàn nửa mặt cùng bên tổn thương
+B. Liệt hoàn toàn nửa mặt đối bên tổn thương
+C. Liệt phần dưới của mặt đối bên tổn thương, phần trên mặt (trán) không bị ảnh hưởng
+D. Liệt phần trên của mặt đối bên tổn thương, phần dưới mặt không bị ảnh hưởng
+E. Không có liệt mặt
+Đáp án: C
+Giải thích: Phần nhân thần kinh mặt chi phối cho các cơ vùng mặt trên (cơ trán, cơ vòng mắt) nhận sợi vỏ-nhân từ cả hai bên bán cầu não. Phần nhân chi phối cho các cơ vùng mặt dưới chỉ nhận sợi từ vỏ não bên đối diện. Do đó, một tổn thương nơron vận động trên sẽ gây liệt các cơ mặt dưới bên đối diện, nhưng chức năng của trán (nhăn trán, nhắm mắt) vẫn được bảo tồn tương đối.
+Câu 108. Thần kinh trung gian mang theo những loại sợi chức năng nào?
+A. Chỉ có sợi vận động
+B. Chỉ có sợi cảm giác thân thể
+C. Sợi cảm giác vị giác (2/3 trước lưỡi) và sợi đối giao cảm
+D. Chỉ có sợi giao cảm
+E. Sợi vận động và sợi vị giác
+Đáp án: C
+Giải thích: Thần kinh trung gian được coi là phần cảm giác và tự chủ của thần kinh VII. Nó chứa các sợi cảm giác vị giác cho hai phần ba trước của lưỡi và các sợi đối giao cảm trước hạch chi phối cho tuyến lệ, các tuyến niêm mạc mũi miệng, và các tuyến nước bọt dưới hàm, dưới lưỡi.
+Câu 109. Thần kinh mặt (VII) thoát ra khỏi nền sọ qua lỗ nào?
+A. Lỗ bầu dục
+B. Lỗ tròn
+C. Lỗ trâm chũm
+D. Ống tai trong
+E. Lỗ tĩnh mạch cảnh
+Đáp án: C
+Giải thích: Sau một đoạn đường đi phức tạp trong ống thần kinh mặt bên trong xương đá, thân chính của thần kinh mặt thoát ra khỏi nền sọ tại lỗ trâm chũm để đi vào tuyến mang tai.
+Câu 110. Nhánh nào của thần kinh mặt trong xương đá chi phối cho cơ bàn đạp?
+A. Thần kinh đá lớn
+B. Thừng nhĩ
+C. Thần kinh cơ bàn đạp
+D. Nhánh tai sau
+E. Nhánh nối với thần kinh X
+Đáp án: C
+Giải thích: Trong đoạn đi xuống của ống thần kinh mặt, ngay trước khi thoát ra ở lỗ trâm chũm, thần kinh mặt tách ra một nhánh nhỏ là thần kinh cơ bàn đạp để chi phối cho cơ bàn đạp trong tai giữa.
+Câu 111. Liệt cơ bàn đạp sẽ gây ra triệu chứng gì?
+A. Điếc
+B. Chóng mặt
+C. Nghe vang và khó chịu với âm thanh lớn 
+D. Mất thăng bằng
+E. Ù tai
+Đáp án: C
+Giải thích: Cơ bàn đạp có chức năng làm giảm chấn động của xương bàn đạp, bảo vệ tai trong khỏi các âm thanh lớn. Khi cơ này bị liệt, các âm thanh bình thường có thể được cảm nhận là quá lớn, gây khó chịu, một tình trạng gọi là hyperacusis.
+Câu 112. Thừng nhĩ có chức năng gì?
+A. Vận động cơ lưỡi và cảm giác đau 2/3 trước lưỡi
+B. Cảm giác vị giác 2/3 trước lưỡi và đối giao cảm cho tuyến dưới hàm, dưới lưỡi
+C. Vận động cơ màng nhĩ và cảm giác tai ngoài
+D. Cảm giác vị giác 1/3 sau lưỡi và đối giao cảm cho tuyến mang tai
+E. Vận động cơ mặt và cảm giác da mặt
+Đáp án: B
+Giải thích: Thừng nhĩ là một nhánh quan trọng của thần kinh mặt, tách ra trong ống thần kinh mặt. Nó chứa hai loại sợi: (1) sợi cảm giác vị giác từ hai phần ba trước của lưỡi và (2) sợi đối giao cảm trước hạch đến hạch dưới hàm để chi phối tuyến nước bọt dưới hàm và dưới lưỡi.
+Câu 113. Sau khi rời khỏi hòm nhĩ qua khe đá nhĩ, thừng nhĩ gia nhập vào thần kinh nào?
+A. Thần kinh tai thái dương
+B. Thần kinh huyệt răng dưới
+C. Thần kinh lưỡi
+D. Thần kinh má
+E. Thần kinh hạ thiệt
+Đáp án: C
+Giải thích: Thừng nhĩ sau khi thoát ra khỏi sọ qua khe đá nhĩ sẽ đi vào hố dưới thái dương và gia nhập vào thân thần kinh lưỡi (một nhánh của V3). Các sợi của nó sau đó đi cùng thần kinh lưỡi để đến lưỡi và hạch dưới hàm.
+Câu 114. Một bệnh nhân bị tổn thương thần kinh mặt tại hạch gối (ví dụ: do virus Herpes Zoster trong hội chứng Ramsay Hunt). Tổ hợp triệu chứng nào sau đây có khả năng xảy ra nhất?
+A. Chỉ có liệt mặt cùng bên
+B. Liệt mặt, mất vị giác, nghe vang (hyperacusis)
+C. Liệt mặt, mất vị giác, nghe vang, và khô mắt cùng bên
+D. Liệt mặt và mất cảm giác nửa mặt
+E. Liệt mặt và chóng mặt
+Đáp án: C
+Giải thích: Hạch gối là nơi chứa thân nơron cảm giác vị giác và là điểm mà thần kinh đá lớn (chi phối tuyến lệ) tách ra. Một tổn thương tại đây sẽ ảnh hưởng đến tất cả các chức năng của thần kinh mặt ở đoạn xa hơn: vận động (liệt mặt), chức năng cơ bàn đạp (nghe vang), vị giác và tiết nước bọt (thừng nhĩ), và thêm vào đó là chức năng tiết nước mắt (thần kinh đá lớn), gây khô mắt.
+Câu 115. Thần kinh đá lớn mang loại sợi nào và đi đến đâu?
+A. Sợi đối giao cảm, đến hạch tai
+B. Sợi đối giao cảm, đến hạch chân bướm khẩu cái
+C. Sợi cảm giác, đến niêm mạc mũi
+D. Sợi vận động, đến cơ căng màn khẩu cái
+E. Sợi giao cảm, đến tuyến lệ
+Đáp án: B
+Giải thích: Thần kinh đá lớn là nhánh bên đầu tiên của thần kinh mặt, tách ra ở hạch gối. Nó chứa các sợi đối giao cảm trước hạch đi đến hố chân bướm khẩu cái, nơi chúng synap tại hạch chân bướm khẩu cái để chi phối tuyến lệ và các tuyến niêm mạc.
+Câu 116. Năm nhánh tận của thần kinh mặt là gì?
+A. Trán, Gò má, Má, Môi, Cằm
+B. Thái dương, Gò má, Má, Bờ hàm dưới, Cổ
+C. Trên ổ mắt, Dưới ổ mắt, Cằm, Tai, Mũi
+D. Lệ, Trán, Mũi mi, Má, Cổ
+E. Đá lớn, Thừng nhĩ, Bàn đạp, Tai sau, Hai bụng
+Đáp án: B
+Giải thích: Sau khi đi vào tuyến mang tai, thần kinh mặt chia thành 5 nhóm nhánh tận chính, tỏa ra như hình nan quạt để chi phối các cơ mặt. Các nhánh này theo thứ tự từ trên xuống dưới là: Thái dương, Gò má, Má, Bờ hàm dưới, và Cổ.
+Câu 117. Nhánh nào của thần kinh mặt có nguy cơ bị tổn thương trong phẫu thuật vùng góc hàm dưới, có thể đi dưới bờ dưới xương hàm dưới?
+A. Nhánh thái dương
+B. Nhánh gò má
+C. Nhánh má
+D. Nhánh bờ hàm dưới
+E. Nhánh cổ
+Đáp án: D
+Giải thích: Nhánh bờ hàm dưới có mối liên quan quan trọng về ngoại khoa với bờ dưới xương hàm dưới. Trong một tỷ lệ đáng kể các trường hợp (20-50%), nó có thể chạy xuống dưới bờ xương hàm trước khi vòng lên để chi phối các cơ môi dưới và cằm, làm nó dễ bị tổn thương trong các phẫu thuật ở vùng này.
+Câu 118. Nguyên ủy của các sợi đối giao cảm trong thần kinh mặt là nhân nào?
+A. Nhân Edinger-Westphal
+B. Nhân nước bọt trên và nhân lệ tỵ
+C. Nhân nước bọt dưới
+D. Nhân lưng thần kinh X
+E. Nhân hoài nghi
+Đáp án: B
+Giải thích: Các sợi đối giao cảm trước hạch của thần kinh VII bắt nguồn từ các nhân nước bọt ở cầu não. Cụ thể là nhân nước bọt trên (cho tuyến dưới hàm/dưới lưỡi) và một nhóm tế bào riêng biệt có thể được gọi là nhân lệ tỵ (cho tuyến lệ).
+Câu 119. Một bệnh nhân bị liệt Bell (liệt mặt ngoại biên vô căn) bên trái. Dấu hiệu nào sau đây sẽ xuất hiện?
+A. Chỉ có méo miệng về bên phải khi cười.
+B. Không thể nhăn trán và nhắm kín mắt bên trái, rãnh mũi-má mờ, méo miệng về bên phải.
+C. Không thể nhăn trán bên trái, nhưng vẫn nhắm mắt và cười bình thường.
+D. Liệt nửa mặt dưới bên phải.
+E. Yếu cơ nhai bên trái.
+Đáp án: B
+Giải thích: Liệt Bell là một tổn thương nơron vận động dưới, ảnh hưởng đến toàn bộ thân thần kinh mặt. Do đó, tất cả các cơ biểu hiện nét mặt ở cùng bên tổn thương (bên trái) sẽ bị liệt, bao gồm cả phần trên (không nhăn trán, không nhắm kín mắt - dấu hiệu Bell) và phần dưới (rãnh mũi-má mờ, miệng bị kéo lệch về bên lành là bên phải khi cười).
+Câu 120. Phản xạ nào có nhánh đi vào là thần kinh V1 và nhánh đi ra là thần kinh VII?
+A. Phản xạ ánh sáng
+B. Phản xạ điều tiết
+C. Phản xạ giác mạc
+D. Phản xạ nôn
+E. Phản xạ ho
+Đáp án: C
+Giải thích: Khi một vật chạm vào giác mạc, tín hiệu cảm giác được truyền về qua nhánh mắt (V1) của thần kinh sinh ba. Tín hiệu vận động được gửi đi qua thần kinh mặt (VII) để gây co cơ vòng mắt, dẫn đến động tác nhắm mắt bảo vệ.
+Câu 121. Thần kinh ống chân bướm (thần kinh Vidian) được tạo thành bởi sự hợp nhất của hai thần kinh nào?
+A. Thần kinh đá lớn và thần kinh đá bé
+B. Thần kinh đá lớn và thần kinh đá sâu
+C. Thần kinh đá bé và thần kinh đá sâu
+D. Thần kinh mũi khẩu cái và thần kinh khẩu cái lớn
+E. Thần kinh lệ và thần kinh trán
+Đáp án: B
+Giải thích: Thần kinh đá lớn (mang sợi đối giao cảm từ TK VII) hợp với thần kinh đá sâu (mang sợi giao cảm từ đám rối quanh động mạch cảnh trong) để tạo thành thần kinh ống chân bướm. Thần kinh này sau đó đi đến hạch chân bướm khẩu cái.
+Câu 122. Đám rối nội tuyến mang tai được tạo thành bởi sự phân nhánh và nối tiếp của thần kinh nào?
+A. Thần kinh V3
+B. Thần kinh VII
+C. Thần kinh IX
+D. Thần kinh X
+E. Đám rối cổ
+Đáp án: B
+Giải thích: Ở trong tuyến mang tai, hai thân chính (thái dương-mặt và cổ-mặt) của thần kinh mặt tiếp tục phân nhánh và nối với nhau để tạo thành một mạng lưới phức tạp gọi là đám rối nội tuyến mang tai. Từ đám rối này mới tách ra năm nhánh tận.
+Câu 123. Một bệnh nhân bị gãy xương thái dương, đường gãy đi qua ống thần kinh mặt, ở đoạn giữa hạch gối và chỗ tách ra thần kinh cơ bàn đạp. Bệnh nhân sẽ có triệu chứng nào?
+A. Liệt mặt, khô mắt
+B. Liệt mặt, mất vị giác 2/3 trước lưỡi, nghe vang
+C. Chỉ có liệt mặt
+D. Liệt mặt, mất vị giác, nhưng không nghe vang và không khô mắt
+E. Khô mắt, mất vị giác, nhưng không liệt mặt
+Đáp án: B
+Giải thích: Tổn thương ở vị trí này nằm sau hạch gối và thần kinh đá lớn (nên không khô mắt), nhưng nằm trước chỗ tách ra của thần kinh cơ bàn đạp và thừng nhĩ. Do đó, bệnh nhân sẽ bị liệt vận động (liệt mặt), liệt cơ bàn đạp (nghe vang), và tổn thương thừng nhĩ (mất vị giác và giảm tiết nước bọt).
+Câu 124. Thần kinh nào chi phối cảm giác cho da vùng cằm và môi dưới?
+A. Thần kinh má (nhánh của V3)
+B. Nhánh bờ hàm dưới (nhánh của VII)
+C. Thần kinh cằm (nhánh tận của thần kinh huyệt răng dưới, V3)
+D. Nhánh cổ (nhánh của VII)
+E. Thần kinh ngang cổ
+Đáp án: C
+Giải thích: Thần kinh cằm là nhánh tận của thần kinh huyệt răng dưới (V3). Nó thoát ra khỏi xương hàm dưới qua lỗ cằm và chi phối cảm giác cho da của môi dưới và cằm.
+Câu 125. Nhánh nào của thần kinh sinh ba có liên quan mật thiết đến thừng nhĩ?
+A. Thần kinh tai thái dương
+B. Thần kinh lưỡi
+C. Thần kinh huyệt răng dưới
+D. Thần kinh má
+E. Thần kinh gò má
+Đáp án: B
+Giải thích: Thừng nhĩ (từ TK VII) sau khi rời sọ sẽ gia nhập và đi cùng với thần kinh lưỡi (từ TK V3) trong hố dưới thái dương để mang các sợi vị giác và đối giao cảm đến lưỡi và hạch dưới hàm.
+Câu 126. Cơ căng màn khẩu cái được chi phối bởi thần kinh nào?
+A. Thần kinh X (Lang thang)
+B. Thần kinh VII (Mặt)
+C. Thần kinh V3 (Hàm dưới)
+D. Thần kinh IX (Lưỡi hầu)
+E. Thần kinh XI (Phụ)
+Đáp án: C
+Giải thích: Hầu hết các cơ của khẩu cái mềm được chi phối bởi thần kinh X. Tuy nhiên, cơ căng màn khẩu cái là một ngoại lệ, nó được chi phối bởi một nhánh từ thần kinh tới cơ chân bướm trong, thuộc thần kinh hàm dưới (V3).
+Câu 127. Nhánh nào của thần kinh mặt bắt chéo cung gò má để chi phối cho các cơ vùng trán và quanh mắt?
+A. Nhánh má
+B. Nhánh gò má
+C. Nhánh thái dương
+D. Nhánh bờ hàm dưới
+E. Nhánh cổ
+Đáp án: C
+Giải thích: Các nhánh thái dương của thần kinh mặt chạy lên trên, bắt chéo cung gò má để đi vào vùng thái dương, chi phối cho các cơ tai, bụng trán của cơ chẩm trán, cơ vòng mắt và cơ cau mày.
+Câu 128. Đau dây thần kinh sinh ba thường ảnh hưởng đến các nhánh nào nhất?
+A. V1 và V2
+B. V2 và V3
+C. V1 và V3
+D. Chỉ V1
+E. Cả ba nhánh như nhau
+Đáp án: B
+Giải thích: Mặc dù có thể xảy ra ở bất kỳ nhánh nào, đau dây thần kinh sinh ba phổ biến nhất ở các vùng chi phối của thần kinh hàm trên (V2) và thần kinh hàm dưới (V3). Nhánh mắt (V1) ít bị ảnh hưởng hơn.
+Câu 129. Thần kinh nào chi phối cảm giác cho phần lớn da đầu, kéo dài ra sau đến đường khớp lambda?
+A. Thần kinh trên ổ mắt (nhánh của V1)
+B. Thần kinh tai thái dương (nhánh của V3)
+C. Thần kinh chẩm lớn (nhánh sau C2)
+D. Thần kinh chẩm nhỏ (từ đám rối cổ)
+E. Thần kinh trán (nhánh của V1)
+Đáp án: A
+Giải thích: Thần kinh trên ổ mắt, một nhánh của thần kinh trán (V1), sau khi rời khỏi ổ mắt sẽ chạy lên vùng trán và chia nhánh chi phối cho da vùng trán và da đầu, kéo dài ra sau đến tận đường khớp lambda.
+Câu 130. Một bệnh nhân sau phẫu thuật cắt bỏ tuyến mang tai bị yếu các cơ ở môi dưới và cằm, gây khó khăn khi mím môi và làm miệng bị lệch. Nhánh thần kinh nào có khả năng bị tổn thương nhất?
+A. Nhánh má
+B. Nhánh gò má
+C. Nhánh bờ hàm dưới
+D. Nhánh cổ
+E. Thần kinh lưỡi
+Đáp án: C
+Giải thích: Nhánh bờ hàm dưới của thần kinh mặt chi phối cho cơ cười và các cơ của môi dưới và cằm (cơ hạ góc miệng, cơ hạ môi dưới, cơ cằm). Tổn thương nhánh này là một biến chứng thường gặp trong phẫu thuật tuyến mang tai, gây ra các triệu chứng như mô tả.
+Câu 131. Thần kinh nào đi giữa hai đầu của cơ chân bướm ngoài?
+A. Thần kinh lưỡi
+B. Thần kinh huyệt răng dưới
+C. Thần kinh má
+D. Thần kinh tai thái dương
+E. Thần kinh cơ cắn
+Đáp án: C
+Giải thích: Thần kinh má, một nhánh của thân trước thần kinh V3, thường đi giữa hai đầu (đầu trên và đầu dưới) của cơ chân bướm ngoài để đi ra vùng má.
+Câu 132. Thần kinh nào chi phối cảm giác cho ống tai ngoài và mặt ngoài màng nhĩ?
+A. Chỉ có thần kinh tai thái dương (V3)
+B. Chỉ có nhánh loa tai của thần kinh X
+C. Chủ yếu là thần kinh tai thái dương (V3) và nhánh loa tai của thần kinh X
+D. Chỉ có thần kinh mặt (VII)
+E. Chỉ có thần kinh lưỡi hầu (IX)
+Đáp án: C
+Giải thích: Sự chi phối cảm giác cho ống tai ngoài và màng nhĩ rất phức tạp, đến từ nhiều nguồn. Thần kinh tai thái dương (nhánh của V3) chi phối phần lớn thành trước và trên. Nhánh loa tai của thần kinh X (nhánh Arnold) chi phối thành sau và dưới. Thần kinh mặt (VII) và lưỡi hầu (IX) cũng có thể đóng góp một phần nhỏ.
+Câu 133. Thần kinh nào đi qua khe đá nhĩ?
+A. Thần kinh đá lớn
+B. Thần kinh đá bé
+C. Thừng nhĩ
+D. Thần kinh cơ bàn đạp
+E. Nhánh nhĩ của thần kinh IX
+Đáp án: C
+Giải thích: Thừng nhĩ, sau khi đi qua hòm nhĩ, sẽ rời khỏi nền sọ qua khe đá nhĩ để đi vào hố dưới thái dương.
+Câu 134. Hạch dưới hàm nhận sợi đối giao cảm trước hạch từ đâu?
+A. Thần kinh lưỡi
+B. Thừng nhĩ (thuộc thần kinh VII)
+C. Thần kinh lưỡi hầu (IX)
+D. Hạch tai
+E. Hạch cổ trên
+Đáp án: B
+Giải thích: Hạch dưới hàm là hạch đối giao cảm của thần kinh mặt. Nó nhận các sợi trước hạch từ thừng nhĩ. Các sợi sau hạch từ đây sẽ chi phối cho tuyến nước bọt dưới hàm và dưới lưỡi.
+Câu 135. Thần kinh nào sau đây chi phối cho bụng sau cơ hai bụng và cơ trâm móng?
+A. Thần kinh V3
+B. Thần kinh VII
+C. Thần kinh IX
+D. Thần kinh X
+E. Thần kinh XII
+Đáp án: B
+Giải thích: Ngay sau khi ra khỏi lỗ trâm chũm, thần kinh mặt (VII) tách ra các nhánh vận động cho bụng sau của cơ hai bụng và cơ trâm móng.
+Phần IV: Các Dây Thần Kinh Vùng Hầu Họng, Cổ và Lưỡi
+Phức hợp Lỗ Tĩnh Mạch Cảnh: Thần kinh IX, X, và XI
+Câu 136. Thần kinh lưỡi hầu (IX) có chức năng nào sau đây?
+A. Vận động tất cả các cơ của hầu
+B. Cảm giác vị giác cho 2/3 trước lưỡi
+C. Vận động cơ trâm hầu và đối giao cảm cho tuyến mang tai
+D. Cảm giác chung cho toàn bộ lưỡi
+E. Vận động các cơ của thanh quản
+Đáp án: C
+Giải thích: Thần kinh IX là một dây hỗn hợp phức tạp. Chức năng vận động cơ vân của nó chỉ giới hạn ở cơ trâm hầu. Chức năng đối giao cảm của nó là chi phối tiết dịch cho tuyến mang tai (qua hạch tai). Nó cũng có chức năng cảm giác chung và vị giác cho 1/3 sau lưỡi và cảm giác từ hầu, tai giữa.
+Câu 137. Phản xạ nôn có cung phản xạ như thế nào?
+A. Nhánh vào: TK X, Nhánh ra: TK IX
+B. Nhánh vào: TK IX, Nhánh ra: TK X
+C. Nhánh vào: TK V, Nhánh ra: TK VII
+D. Nhánh vào: TK VII, Nhánh ra: TK XII
+E. Nhánh vào: TK XII, Nhánh ra: TK X
+Đáp án: B
+Giải thích: Khi kích thích thành sau họng, tín hiệu cảm giác được truyền về qua thần kinh lưỡi hầu (IX) (nhánh vào). Tín hiệu vận động được truyền đi qua thần kinh lang thang (X) để gây co các cơ hầu và nâng khẩu cái mềm (nhánh ra).
+Câu 138. Các sợi đối giao cảm của thần kinh lưỡi hầu (IX) có nguyên ủy từ nhân nào và synap tại hạch nào?
+A. Nguyên ủy từ nhân nước bọt trên, synap tại hạch dưới hàm
+B. Nguyên ủy từ nhân nước bọt dưới, synap tại hạch tai
+C. Nguyên ủy từ nhân Edinger-Westphal, synap tại hạch mi
+D. Nguyên ủy từ nhân lưng thần kinh X, synap tại các hạch nội tại
+E. Nguyên ủy từ nhân hoài nghi, không synap
+Đáp án: B
+Giải thích: Các sợi đối giao cảm trước hạch của thần kinh IX bắt nguồn từ nhân nước bọt dưới. Chúng đi theo thần kinh IX, nhánh nhĩ, rồi thần kinh đá bé để đến hạch tai và synap tại đây. Các sợi sau hạch sau đó đi theo thần kinh tai thái dương để đến tuyến mang tai.
+Câu 139. Nhánh xoang cảnh của thần kinh lưỡi hầu (IX) có chức năng gì?
+A. Vận động cho các cơ vùng cổ
+B. Chi phối cảm giác da vùng xoang cảnh
+C. Dẫn truyền thông tin từ các thụ thể hóa học và áp lực ở thể cảnh và xoang cảnh
+D. Chi phối đối giao cảm cho tim
+E. Mang các sợi giao cảm đến đầu
+Đáp án: C
+Giải thích: Nhánh xoang cảnh chứa các sợi cảm giác đặc biệt dẫn truyền thông tin về nồng độ O2, CO2, pH máu từ các thụ thể hóa học ở thể cảnh, và thông tin về huyết áp từ các thụ thể áp lực thành xoang cảnh. Thông tin này rất quan trọng để điều hòa hô hấp và tuần hoàn.
+Câu 140. Thần kinh lang thang (X) là thần kinh vận động chính cho các cơ của hầu và khẩu cái mềm thông qua nhánh nào?
+A. Nhánh thanh quản trên
+B. Nhánh thanh quản quặt ngược
+C. Nhánh hầu
+D. Nhánh tim
+E. Nhánh loa tai
+Đáp án: C
+Giải thích: Nhánh hầu là thần kinh vận động chính của hầu. Nó tách ra từ thần kinh X và tham gia tạo thành đám rối hầu, từ đó phân phối các sợi vận động (chủ yếu có nguồn gốc từ rễ sọ của thần kinh XI đi cùng TK X) tới hầu hết các cơ của hầu và khẩu cái mềm (trừ cơ trâm hầu và cơ căng màn khẩu cái).
+Câu 141. Một bệnh nhân bị tổn thương thần kinh X bên phải. Khi khám, yêu cầu bệnh nhân nói "A", quan sát thấy lưỡi gà bị kéo lệch sang bên trái. Tại sao?
+A. Do cơ nâng màn khẩu cái bên phải bị liệt, bên trái co kéo lưỡi gà sang phía mình.
+B. Do cơ căng màn khẩu cái bên phải bị liệt.
+C. Do cơ lưỡi gà bên trái bị liệt.
+D. Do lưỡi bị liệt và đẩy lưỡi gà sang bên.
+E. Đây là một phát hiện bình thường.
+Đáp án: A
+Giải thích: Thần kinh X chi phối cơ nâng màn khẩu cái, cơ có tác dụng kéo khẩu cái mềm lên trên và ra sau. Khi thần kinh X bên phải bị liệt, cơ nâng màn khẩu cái bên phải không hoạt động. Cơ bên trái còn khỏe sẽ co lại và kéo toàn bộ khẩu cái mềm, bao gồm cả lưỡi gà, về phía bên lành (bên trái).
+Câu 142. Thần kinh thanh quản trên, một nhánh của thần kinh X, chia thành hai nhánh là:
+A. Nhánh trong (cảm giác) và nhánh ngoài (vận động)
+B. Nhánh trước (vận động) và nhánh sau (cảm giác)
+C. Nhánh trên (cảm giác) và nhánh dưới (vận động)
+D. Nhánh hầu và nhánh thanh quản
+E. Nhánh khí quản và nhánh thực quản
+Đáp án: A
+Giải thích: Thần kinh thanh quản trên chia thành nhánh trong và nhánh ngoài. Nhánh trong lớn hơn, chủ yếu là cảm giác, xuyên qua màng giáp móng để chi phối niêm mạc thanh quản phía trên nếp thanh âm. Nhánh ngoài nhỏ hơn, chủ yếu là vận động, đi xuống để chi phối cho cơ nhẫn giáp.
+Câu 143. Cơ nào sau đây KHÔNG được chi phối bởi thần kinh thanh quản quặt ngược?
+A. Cơ nhẫn phễu sau
+B. Cơ nhẫn phễu bên
+C. Cơ giáp phễu
+D. Cơ phễu ngang
+E. Cơ nhẫn giáp
+Đáp án: E
+Giải thích: Thần kinh thanh quản quặt ngược (một nhánh của TK X) chi phối vận động cho TẤT CẢ các cơ nội tại của thanh quản NGOẠI TRỪ cơ nhẫn giáp. Cơ nhẫn giáp được chi phối bởi nhánh ngoài của thần kinh thanh quản trên.
+Câu 144. Đường đi của thần kinh thanh quản quặt ngược bên phải và bên trái khác nhau như thế nào?
+A. Bên phải vòng dưới động mạch dưới đòn, bên trái vòng dưới cung động mạch chủ.
+B. Bên trái vòng dưới động mạch dưới đòn, bên phải vòng dưới cung động mạch chủ.
+C. Cả hai đều vòng dưới động mạch dưới đòn.
+C. Cả hai đều vòng dưới cung động mạch chủ.
+E. Không có sự khác biệt nào.
+Đáp án: A
+Giải thích: Do sự phát triển khác nhau của các cung động mạch chủ trong phôi thai, đường đi của hai thần kinh này không đối xứng. Bên phải, thần kinh thanh quản quặt ngược tách ra từ thần kinh X và vòng từ trước ra sau, ở dưới động mạch dưới đòn phải. Bên trái, nó tách ra thấp hơn trong ngực và vòng dưới cung động mạch chủ.
+Câu 145. Một bệnh nhân sau phẫu thuật cắt tuyến giáp bị khàn tiếng. Tổn thương thần kinh nào có khả năng nhất đã xảy ra?
+A. Thần kinh thanh quản trên
+B. Thần kinh thanh quản quặt ngược
+C. Thân chính thần kinh X
+D. Thần kinh hạ thiệt (XII)
+E. Thần kinh lưỡi hầu (IX)
+Đáp án: B
+Giải thích: Thần kinh thanh quản quặt ngược chạy lên trong rãnh khí-thực quản và có liên quan rất mật thiết với mặt sau của tuyến giáp. Nó rất dễ bị tổn thương trong quá trình phẫu thuật tuyến giáp. Vì thần kinh này chi phối hầu hết các cơ của dây thanh, tổn thương nó sẽ gây liệt dây thanh và dẫn đến khàn tiếng.
+Câu 146. Thần kinh phụ (XI) có hai rễ là:
+A. Rễ sọ và rễ tủy sống
+B. Rễ trước và rễ sau
+C. Rễ vận động và rễ cảm giác
+D. Rễ trên và rễ dưới
+E. Rễ trong và rễ ngoài
+Đáp án: A
+Giải thích: Thần kinh phụ (XI) có nguồn gốc độc đáo từ hai phần riêng biệt: phần sọ (rễ sọ) có nguyên ủy từ nhân hoài nghi ở hành não, và phần tủy sống (rễ tủy sống) có nguyên ủy từ các đoạn tủy cổ trên.
+Câu 147. Rễ sọ của thần kinh phụ (XI) sau khi rời sọ sẽ làm gì?
+A. Chi phối trực tiếp cho cơ ức đòn chũm
+B. Nhập vào thần kinh X để chi phối các cơ hầu và thanh quản
+C. Nhập vào thần kinh IX để chi phối tuyến mang tai
+D. Nhập vào thần kinh XII để chi phối cơ lưỡi
+E. Tạo thành một thần kinh riêng biệt đi xuống cổ
+Đáp án: B
+Giải thích: Rễ sọ của thần kinh XI sau khi đi qua lỗ tĩnh mạch cảnh sẽ ngay lập tức tách ra khỏi rễ tủy sống và gia nhập vào thần kinh lang thang (X). Các sợi của nó thực chất hoạt động như một phần của thần kinh X, chi phối vận động cho các cơ của khẩu cái mềm, hầu và thanh quản.
+Câu 148. Rễ tủy sống của thần kinh phụ (XI) chi phối vận động cho các cơ nào?
+A. Cơ thang và cơ ức đòn chũm
+B. Các cơ dưới móng
+C. Các cơ bậc thang
+D. Cơ nâng vai và các cơ trám
+E. Cơ bám da cổ
+Đáp án: A
+Giải thích: Sau khi rời khỏi rễ sọ, rễ tủy sống của thần kinh XI tiếp tục đi xuống cổ, chi phối vận động cho cơ ức đòn chũm và cơ thang.
+Câu 149. Một bệnh nhân bị tổn thương rễ tủy sống của thần kinh phụ (XI) bên phải ở tam giác cổ sau (ví dụ: do sinh thiết hạch). Dấu hiệu lâm sàng nào sẽ xuất hiện?
+A. Khó quay đầu sang trái chống lại lực cản
+B. Khó quay đầu sang phải chống lại lực cản
+C. Vai bên phải bị xệ xuống và yếu động tác nhún vai
+D. Liệt nửa mặt phải
+E. Khàn tiếng
+Đáp án: C
+Giải thích: Thần kinh XI đi rất nông trong tam giác cổ sau và dễ bị tổn thương. Tổn thương ở đây sẽ ảnh hưởng đến sự chi phối cho cơ thang, gây liệt cơ này. Hậu quả là vai bên tổn thương sẽ bị xệ xuống và bệnh nhân không thể hoặc rất yếu khi thực hiện động tác nhún vai. Chức năng cơ ức đòn chũm thường không bị ảnh hưởng vì thần kinh đã cho nhánh vào cơ này ở vị trí cao hơn.
+Câu 150. Nhân hoài nghi là nhân nguyên ủy vận động cho các sợi của những thần kinh nào?
+A. V, VII, IX
+B. VII, IX, X
+C. IX, X, và rễ sọ của XI
+D. X, XI, XII
+E. VII, X, XII
+Đáp án: C
+Giải thích: Nhân hoài nghi là một cột nhân vận động dài trong hành não, là nơi xuất phát của các sợi vận động cơ vân (loại vận tạng đặc biệt) chi phối các cơ có nguồn gốc từ cung mang thứ 3, 4 và 6. Các sợi này đi ra trong thành phần của thần kinh IX (cơ trâm hầu), thần kinh X (cơ hầu, thanh quản), và rễ sọ của thần kinh XI (sau đó nhập vào TK X).
+Câu 151. Đau dây thần kinh lưỡi hầu có đặc điểm là các cơn đau kịch phát ở vùng nào?
+A. Trán và mắt
+B. Má và hàm trên
+C. Cằm và hàm dưới
+D. Họng, sau góc hàm, và trong tai
+E. Chẩm và gáy
+Đáp án: D
+Giải thích: Đau dây thần kinh IX là tình trạng đau từng đợt ngắn nhưng rất nặng, thường được khởi phát bởi hành động nuốt, nói hoặc ngáp. Cơn đau khu trú ở vùng chi phối cảm giác của thần kinh IX, bao gồm họng, vùng hạnh nhân, gốc lưỡi, và thường lan ra tai (do nhánh nhĩ chi phối hòm nhĩ).
+Câu 152. Nhánh loa tai của thần kinh lang thang chi phối cảm giác cho vùng nào và có thể gây ra phản xạ gì khi bị kích thích?
+A. Chi phối da mặt, gây phản xạ nháy mắt
+B. Chi phối niêm mạc mũi, gây phản xạ hắt hơi
+C. Chi phối ống tai ngoài, có thể gây phản xạ ho 
+D. Chi phối niêm mạc hầu, gây phản xạ nôn
+E. Chi phối giác mạc, gây chảy nước mắt
+Đáp án: C
+Giải thích: Nhánh loa tai của thần kinh X chi phối cảm giác cho một phần da ở xoăn tai và thành sau dưới của ống tai ngoài. Ở một số người, việc kích thích vùng này (ví dụ: khi lấy ráy tai) có thể gây ra phản xạ ho do sự liên hệ trung ương với các trung tâm ho.
+Câu 153. Thần kinh nào sau đây đi giữa động mạch cảnh trong và tĩnh mạch cảnh trong trong bao cảnh ở cổ?
+A. Thần kinh IX
+B. Thần kinh X
+C. Thần kinh XI
+D. Thần kinh XII
+E. Thần kinh hoành
+Đáp án: B
+Giải thích: Thần kinh lang thang (X) chạy thẳng xuống cổ bên trong bao cảnh, nằm ở phía sau và giữa tĩnh mạch cảnh trong (nằm ngoài) và động mạch cảnh chung/cảnh trong (nằm trong).
+Câu 154. Thân lang thang trước và sau ở bụng được hình thành chủ yếu từ thần kinh lang thang nào?
+A. Thân trước từ TK X trái, thân sau từ TK X phải
+B. Thân trước từ TK X phải, thân sau từ TK X trái
+C. Cả hai thân đều từ TK X trái
+D. Cả hai thân đều từ TK X phải
+E. Cả hai thân nhận sợi đều từ cả hai bên
+Đáp án: A
+Giải thích: Do sự xoay của dạ dày trong quá trình phát triển phôi thai, thần kinh X trái có xu hướng đi ra phía trước thực quản để tạo thành thân lang thang trước (chi phối mặt trước dạ dày), còn thần kinh X phải đi ra phía sau để tạo thành thân lang thang sau (chi phối mặt sau dạ dày). Tuy nhiên, cả hai thân đều nhận một số sợi từ bên đối diện qua đám rối thực quản.
+Câu 155. Rễ tủy sống của thần kinh phụ (XI) có một đoạn đường đi đặc biệt là:
+A. Đi qua xoang hang
+B. Đi lên qua lỗ lớn xương chẩm vào trong sọ rồi lại đi ra ngoài qua lỗ tĩnh mạch cảnh
+C. Đi vòng quanh cung động mạch chủ
+D. Đi xuyên qua tuyến giáp
+E. Đi trong ống tai trong
+Đáp án: B
+Giải thích: Các sợi của rễ tủy sống hình thành một thân đi lên trong ống sống, đi vào hộp sọ qua lỗ lớn, chạy một đoạn ngắn trong sọ, sau đó hợp với rễ sọ và cùng đi ra khỏi sọ qua lỗ tĩnh mạch cảnh.
+Câu 156. Đám rối hầu được tạo thành bởi sự góp phần của các nhánh từ những thần kinh nào?
+A. Chỉ có TK X
+B. TK IX và TK X
+C. TK IX, TK X, và thân giao cảm
+D. TK IX, TK X, TK XI, và TK XII
+E. TK V, TK VII, và TK IX
+Đáp án: C
+Giải thích: Đám rối hầu là một mạng lưới thần kinh phức tạp nằm trên cơ khít hầu giữa, được tạo thành bởi sự kết hợp của các nhánh hầu từ thần kinh IX (cảm giác), thần kinh X (vận động), và các nhánh thanh quản-hầu từ thân giao cảm (vận mạch).
+Câu 157. Tổn thương biệt lập thần kinh thanh quản trên sẽ gây ra triệu chứng gì?
+A. Khàn tiếng nặng và khó thở
+B. Mất cảm giác phần trên thanh quản và yếu khả năng thay đổi cao độ giọng nói
+C. Liệt hoàn toàn dây thanh
+D. Mất phản xạ nôn
+E. Khó nuốt thức ăn đặc
+Đáp án: B
+Giải thích: Tổn thương thần kinh thanh quản trên sẽ làm mất cảm giác niêm mạc thanh quản trên nếp thanh âm (do tổn thương nhánh trong), làm tăng nguy cơ sặc. Nó cũng gây liệt cơ nhẫn giáp (do tổn thương nhánh ngoài), cơ có vai trò làm căng dây thanh để tạo ra các âm có cao độ cao. Do đó, bệnh nhân sẽ có giọng nói đơn điệu, yếu, không lên cao được.
+Câu 158. Thần kinh nào đi qua lỗ tĩnh mạch cảnh nhưng KHÔNG chứa trong bao cảnh ở cổ?
+A. Thần kinh IX
+B. Thần kinh X
+C. Thần kinh XI
+D. Cả A và C
+E. Không có thần kinh nào
+Đáp án: C
+Giải thích: Cả ba thần kinh IX, X, và XI đều đi qua lỗ tĩnh mạch cảnh. Tuy nhiên, ở cổ, chỉ có thần kinh X chạy bên trong bao cảnh. Thần kinh IX chạy ra trước giữa động mạch cảnh trong và tĩnh mạch cảnh trong rồi đi ra ngoài. Thần kinh XI chạy ra sau ngoài để đến cơ ức đòn chũm.
+Câu 159. Hạch trên và hạch dưới là các hạch cảm giác của thần kinh nào?
+A. Thần kinh VII và VIII
+B. Thần kinh IX và X
+C. Thần kinh V
+D. Thần kinh XI và XII
+E. Thần kinh III và IV
+Đáp án: B
+Giải thích: Cả thần kinh lưỡi hầu (IX) và thần kinh lang thang (X) đều có hai hạch cảm giác trên đường đi của chúng ngay sau khi ra khỏi sọ: hạch trên và hạch dưới. Các hạch này chứa thân của các nơron cảm giác.
+Câu 160. Nhân lưng của thần kinh lang thang (X) là nguyên ủy của loại sợi nào?
+A. Sợi vận động cơ vân đến hầu
+B. Sợi cảm giác vị giác
+C. Sợi đối giao cảm trước hạch đến các tạng ở ngực và bụng
+D. Sợi cảm giác đau từ thanh quản
+E. Sợi vận động đến tim
+Đáp án: C
+Giải thích: Nhân lưng thần kinh X là một nhân vận tạng chung lớn, là nguồn chính của các sợi đối giao cảm trước hạch của thần kinh X, chi phối cho các cơ trơn và tuyến của đường hô hấp, tiêu hóa (đến đại tràng ngang) và điều hòa nhịp tim.
+Thần kinh XII (Hạ thiệt)
+Câu 161. Thần kinh hạ thiệt (XII) là một dây thần kinh có chức năng:
+A. Thuần cảm giác
+B. Thuần vận động
+C. Hỗn hợp (vận động và cảm giác)
+D. Hỗn hợp (vận động và đối giao cảm)
+E. Hỗn hợp (cảm giác và vị giác)
+Đáp án: B
+Giải thích: Thần kinh hạ thiệt (XII) là một dây thần kinh thuần vận động, chi phối cho tất cả các cơ nội tại và ngoại lai của lưỡi, ngoại trừ cơ khẩu cái lưỡi (do TK X chi phối).
+Câu 162. Nhân thần kinh hạ thiệt (XII) nằm ở đâu?
+A. Trung não
+B. Cầu não
+C. Hành não, gần đường giữa
+D. Tủy sống cổ
+E. Đồi thị
+Đáp án: C
+Giải thích: Nhân thần kinh hạ thiệt là một nhân vận động dài, nằm ở gần đường giữa, trong phần sau của chất xám hành não. Phần trên của nó nằm bên dưới tam giác thần kinh XII ở sàn não thất bốn.
+Câu 163. Thần kinh hạ thiệt (XII) thoát ra khỏi thân não ở đâu?
+A. Rãnh hành-cầu
+B. Rãnh sau trám hành
+C. Rãnh trước trám hành
+D. Mặt bên cầu não
+E. Hố gian cuống
+Đáp án: C
+Giải thích: Các rễ nhỏ của thần kinh XII thoát ra khỏi mặt trước hành não, ở rãnh trước trám (giữa trám hành và tháp hành).
+Câu 164. Thần kinh hạ thiệt (XII) rời khỏi hộp sọ qua lỗ nào?
+A. Lỗ tĩnh mạch cảnh
+B. Lỗ lớn
+C. Lỗ trâm chũm
+D. Ống thần kinh hạ thiệt
+E. Lỗ bầu dục
+Đáp án: D
+Giải thích: Các rễ của thần kinh XII tập hợp lại thành một thân và chui qua ống thần kinh hạ thiệt ở xương chẩm để ra khỏi sọ.
+Câu 165. Một bệnh nhân bị tổn thương nơron vận động dưới của thần kinh hạ thiệt (XII) bên trái. Khi yêu cầu bệnh nhân thè lưỡi thẳng ra trước, lưỡi sẽ lệch về bên nào?
+A. Lệch về bên phải (bên lành)
+B. Lệch về bên trái (bên bệnh)
+C. Không lệch
+D. Lệch lên trên
+E. Lệch xuống dưới
+Đáp án: B
+Giải thích: Cơ cằm lưỡi là cơ chính thực hiện động tác đưa lưỡi ra trước. Khi cơ cằm lưỡi bên trái bị liệt, cơ cằm lưỡi bên phải còn khỏe sẽ co và đẩy lưỡi về phía bên yếu, tức là bên trái. Do đó, trong tổn thương LMN của TK XII, lưỡi lệch về phía bên tổn thương.
+Câu 166. Thần kinh hạ thiệt (XII) bắt chéo cấu trúc mạch máu nào ở cổ, ngay trên sừng lớn xương móng?
+A. Động mạch cảnh trong
+B. Tĩnh mạch cảnh trong
+C. Quai động mạch lưỡi
+D. Động mạch giáp trên
+E. Thân giáp cổ
+Đáp án: C
+Giải thích: Ở ngang mức góc hàm dưới, thần kinh XII chạy ra trước, bắt chéo mặt ngoài của động mạch cảnh trong, động mạch cảnh ngoài, và đặc biệt là quai của động mạch lưỡi ở ngay trên đỉnh của sừng lớn xương móng.
+Câu 167. "Nhánh xuống" của thần kinh hạ thiệt thực chất chứa các sợi từ đâu?
+A. Từ nhân thần kinh hạ thiệt
+B. Từ thần kinh sống cổ 1 (C1)
+C. Từ thần kinh sống cổ 2 và 3 (C2, C3)
+D. Từ thần kinh lang thang (X)
+E. Từ thân giao cảm
+Đáp án: B
+Giải thích: Nhánh xuống, hay rễ trên của quai cổ, là một nhánh tách ra từ thần kinh XII nhưng thực chất không chứa sợi của TK XII. Nó chứa các sợi từ thần kinh sống cổ 1 (C1) đã "đi nhờ" thần kinh XII một đoạn. Nhánh này sau đó nối với rễ dưới (từ C2, C3) để tạo thành quai cổ.
+Câu 168. Quai cổ chi phối vận động cho nhóm cơ nào?
+A. Các cơ nhai
+B. Các cơ trên móng
+C. Các cơ dưới móng (trừ cơ giáp móng)
+D. Cơ ức đòn chũm và cơ thang
+E. Các cơ của lưỡi
+Đáp án: C
+Giải thích: Quai cổ, được tạo bởi các sợi từ C1, C2, và C3, chi phối cho hầu hết các cơ dưới móng, bao gồm cơ vai móng, cơ ức móng, và cơ ức giáp. Cơ giáp móng là một ngoại lệ, được chi phối bởi một nhánh riêng cũng chứa sợi C1 đi cùng thần kinh XII.
+Câu 169. Thần kinh nào chi phối cho cơ giáp móng và cơ cằm móng?
+A. Thần kinh hạ thiệt (XII)
+B. Quai cổ
+C. Các nhánh chứa sợi C1 đi cùng thần kinh hạ thiệt
+D. Thần kinh lang thang (X)
+E. Thần kinh V3
+Đáp án: C
+Giải thích: Các thần kinh tới cơ giáp móng và cơ cằm móng tách ra từ thần kinh XII nhưng chứa các sợi còn lại của thần kinh sống cổ 1 (C1) mà không phải là sợi thực sự của TK XII.
+Câu 170. Trong tam giác dưới hàm, thần kinh hạ thiệt (XII) nằm ở vị trí nào so với thần kinh lưỡi?
+A. Nằm nông hơn và trước hơn thần kinh lưỡi
+B. Nằm sâu hơn và dưới hơn thần kinh lưỡi
+C. Nằm ngay cạnh nhau ở cùng một mặt phẳng
+D. Thần kinh hạ thiệt nằm trong, thần kinh lưỡi nằm ngoài
+E. Hai thần kinh này không có liên quan ở cổ
+Đáp án: B
+Giải thích: Khi đi ra trước trên cơ móng lưỡi, thần kinh hạ thiệt (XII) nằm bên dưới (sâu hơn) các cấu trúc như phần sâu tuyến dưới hàm, ống tuyến dưới hàm, và thần kinh lưỡi. Thần kinh lưỡi ở vị trí nông hơn và cao hơn so với thần kinh hạ thiệt tại đây.
+Câu 171. Cơ nào sau đây là cơ ngoại lai của lưỡi nhưng KHÔNG được chi phối bởi thần kinh hạ thiệt (XII)?
+A. Cơ cằm lưỡi 
+B. Cơ móng lưỡi 
+C. Cơ trâm lưỡi
+D. Cơ khẩu cái lưỡi 
+E. Tất cả đều do TK XII chi phối
+Đáp án: D
+Giải thích: Thần kinh XII chi phối tất cả các cơ ngoại lai và nội tại của lưỡi, TRỪ cơ khẩu cái lưỡi. Cơ này về mặt chức năng và nguồn gốc phôi thai được xem là một cơ của khẩu cái mềm và được chi phối bởi nhánh hầu của thần kinh lang thang (X).
+Câu 172. Tổn thương nơron vận động trên (UMN) hai bên (ví dụ trong bệnh xơ cứng cột bên teo cơ) sẽ ảnh hưởng đến lưỡi như thế nào?
+A. Lưỡi bị teo nặng
+B. Lưỡi có các bó cơ co giật 
+C. Lưỡi không cử động được hoặc cử động rất chậm, khó khăn (liệt giả hành)
+D. Lưỡi lệch sang một bên
+E. Không ảnh hưởng đến lưỡi
+Đáp án: C
+Giải thích: Tổn thương UMN hai bên sẽ làm mất sự kiểm soát của vỏ não lên nhân hạ thiệt. Điều này không gây teo cơ hay rung giật (dấu hiệu của LMN), mà gây ra tình trạng co cứng, cử động chậm chạp và yếu của lưỡi, gọi là liệt giả hành, ảnh hưởng nghiêm trọng đến phát âm và nuốt.
+    </script>
+    
+    <!-- CODE LOGIC REACT ỨNG DỤNG -->
+    <script type="text/babel">
+        const { useState, useEffect, useRef } = React;
+
+        function parseQuizData(text) {
+            const lines = text.split('\n').map(l => l.trim()).filter(l => l);
+            const questions = [];
+            let currentQ = null;
+            let currentOption = null;
+            let contextBuffer = [];
+
+            lines.forEach(line => {
+                const isOptionA = line.match(/^A[\.\)\:\-\/]\s*(.*)/i);
+                const isOptionB = line.match(/^B[\.\)\:\-\/]\s*(.*)/i);
+                const isOptionC = line.match(/^C[\.\)\:\-\/]\s*(.*)/i);
+                const isOptionD = line.match(/^D[\.\)\:\-\/]\s*(.*)/i);
+                const isOptionE = line.match(/^E[\.\)\:\-\/]\s*(.*)/i);
+                const isAnswer = line.match(/^Đáp án.*?\s*([A-E])/i);
+                const isQuestionHeader = line.match(/^(?:Câu|Question)\s*(\d+)[\.\:\-\)]?\s*(.*)/i);
+
+                if (isQuestionHeader && !isOptionA && !isOptionB && !isOptionC && !isOptionD && !isOptionE && !isAnswer) {
+                    if (currentQ) questions.push(currentQ);
+                    
+                    let id = isQuestionHeader[1];
+                    let textPart = isQuestionHeader[2] || '';
+                    if (contextBuffer.length > 0) {
+                        textPart = contextBuffer.join('\n') + '\n\n' + textPart;
+                        contextBuffer = [];
+                    }
+                    currentQ = { id: id, question: textPart, options: {}, answer: '', explanation: '' };
+                    currentOption = null;
+                } else if (isAnswer) {
+                    if (currentQ) {
+                        currentQ.answer = isAnswer[1].toUpperCase();
+                        currentOption = 'explanation'; 
+                    }
+                } else if (currentQ) {
+                    if (isOptionA) { currentQ.options['A'] = isOptionA[1].trim(); currentOption = 'A'; }
+                    else if (isOptionB) { currentQ.options['B'] = isOptionB[1].trim(); currentOption = 'B'; }
+                    else if (isOptionC) { currentQ.options['C'] = isOptionC[1].trim(); currentOption = 'C'; }
+                    else if (isOptionD) { currentQ.options['D'] = isOptionD[1].trim(); currentOption = 'D'; }
+                    else if (isOptionE) { currentQ.options['E'] = isOptionE[1].trim(); currentOption = 'E'; }
+                    else if (line.match(/^Giải thích/i)) {
+                        currentOption = 'explanation';
+                        currentQ.explanation = line.replace(/^Giải thích.*?\:\s*/i, '');
+                    }
+                    else {
+                        if (currentOption === 'explanation') {
+                            currentQ.explanation += (currentQ.explanation ? '\n' : '') + line;
+                        } else if (currentOption) {
+                            currentQ.options[currentOption] += ' ' + line;
+                        } else {
+                            currentQ.question += (currentQ.question ? '\n' : '') + line;
+                        }
+                    }
+                } else {
+                    if (line.match(/^(Tình huống|Case|Trường hợp)/i)) {
+                        contextBuffer.push(line);
+                    } else if (contextBuffer.length > 0 && !line.match(/^(CÂU HỎI TRẮC NGHIỆM|TEAMDRCAT|Tài liệu|Phần|Mục|Bảng)/i)) {
+                        contextBuffer.push(line);
+                    }
+                }
+            });
+            
+            if (currentQ) questions.push(currentQ);
+            return questions;
+        }
+
+        function App() {
+            const [appState, setAppState] = useState('intro');
+            const [questions, setQuestions] = useState([]);
+            const [currentIndex, setCurrentIndex] = useState(0);
+            const [answers, setAnswers] = useState({});
+            const [flagged, setFlagged] = useState(new Set());
+            const [timeRemaining, setTimeRemaining] = useState(190 * 60); 
+            const [showMatrix, setShowMatrix] = useState(false);
+            const [isPaused, setIsPaused] = useState(false);
+            
+            const scrollContainerRef = useRef(null);
+
+            useEffect(() => {
+                const rawData = document.getElementById('quizData').textContent || '';
+                setQuestions(parseQuizData(rawData));
+            }, []);
+
+            useEffect(() => {
+                if (appState === 'result' && scrollContainerRef.current) {
+                    scrollContainerRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            }, [appState]);
+
+            useEffect(() => {
+                let timer;
+                if (appState === 'quiz' && !isPaused && timeRemaining > 0) {
+                    timer = setInterval(() => setTimeRemaining(p => p - 1), 1000);
+                } else if (timeRemaining <= 0 && appState === 'quiz') {
+                    setAppState('result');
+                }
+                return () => clearInterval(timer);
+            }, [appState, timeRemaining, isPaused]);
+
+            const formatTime = (seconds) => {
+                const h = Math.floor(seconds / 3600);
+                const m = Math.floor((seconds % 3600) / 60);
+                const s = seconds % 60;
+                if (h > 0) return `${h}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+                return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+            };
+
+            const startQuiz = () => {
+                setAppState('quiz');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(190 * 60);
+                setCurrentIndex(0);
+                setIsPaused(false);
+            };
+
+            const restartQuiz = () => {
+                setAppState('intro');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(190 * 60);
+                setCurrentIndex(0);
+                setShowMatrix(false);
+                if (scrollContainerRef.current) {
+                    scrollContainerRef.current.scrollTo({ top: 0 });
+                }
+            };
+
+            const togglePause = () => { if (appState === 'quiz') setIsPaused(!isPaused); };
+
+            const handleSelectAnswer = (key) => {
+                if (answers[currentIndex] || appState !== 'quiz' || isPaused) return;
+                setAnswers(prev => ({ ...prev, [currentIndex]: key }));
+            };
+
+            const toggleFlag = () => {
+                const newFlagged = new Set(flagged);
+                if (newFlagged.has(currentIndex)) newFlagged.delete(currentIndex);
+                else newFlagged.add(currentIndex);
+                setFlagged(newFlagged);
+            };
+
+            const calculateScore = () => questions.reduce((acc, q, i) => (answers[i] === q.answer ? acc + 1 : acc), 0);
+
+            const getEncouragement = () => {
+                if(questions.length === 0) return null;
+                const score = calculateScore();
+                const percent = score / questions.length;
+                if (percent >= 0.9) return { title: "Thần Kinh Thép!", text: "Xuất sắc! 12 đôi dây thần kinh sọ của bạn hoạt động vô cùng hoàn hảo. Kiến thức rất vững vàng!", icon: "fa-brain", color: "text-teal-700 bg-teal-100 border-teal-300" };
+                if (percent >= 0.7) return { title: "Dẫn Truyền Tốt!", text: "Rất tốt! Khả năng ghi nhớ các nhân và đường đi của thần kinh sọ rất ấn tượng. Hãy xem lại vài câu sai nhé.", icon: "fa-stethoscope", color: "text-blue-600 bg-blue-50 border-blue-200" };
+                if (percent >= 0.5) return { title: "Hơi Chập Mạch!", text: "Các đường đi chéo và nhân thần kinh khá phức tạp. Hãy điều chỉnh lại sự tập trung và ôn tập thêm nhé!", icon: "fa-book-medical", color: "text-orange-500 bg-orange-50 border-orange-200" };
+                return { title: "Mất Kết Nối!", text: "Đừng nản chí! Hãy xem lại tài liệu để hiểu rõ hơn về các cấu trúc phức tạp này và làm lại bài nhé!", icon: "fa-notes-medical", color: "text-red-500 bg-red-50 border-red-200" };
+            };
+
+            if (appState === 'intro') {
+                return (
+                    <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-4">
+                        <div className="max-w-2xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-100">
+                            <div className="bg-teal-600 p-10 flex flex-col items-center text-white text-center">
+                                <div className="bg-white/20 p-5 rounded-full mb-5 shadow-inner"><i className="fa-solid fa-brain text-5xl text-white"></i></div>
+                                <h1 className="text-3xl md:text-4xl font-extrabold uppercase tracking-tight mb-2">Thần Kinh Sọ</h1>
+                                <p className="text-teal-100 text-lg font-medium opacity-90 tracking-wide">TÀI LIỆU ĐƯỢC BIÊN SOẠN BỞI TEAMDRCAT</p>
+                            </div>
+                            <div className="p-10">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                                    <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-200 shadow-sm">
+                                        <div className="bg-teal-100 p-3 rounded-xl text-teal-600"><i className="fa-solid fa-list-check text-2xl"></i></div>
+                                        <div><p className="text-xs text-slate-500 font-bold uppercase">Tổng câu hỏi</p><p className="text-2xl font-black text-slate-800">{questions.length}</p></div>
+                                    </div>
+                                    <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-200 shadow-sm">
+                                        <div className="bg-orange-100 p-3 rounded-xl text-orange-600"><i className="fa-regular fa-clock text-2xl"></i></div>
+                                        <div><p className="text-xs text-slate-500 font-bold uppercase">Thời gian</p><p className="text-2xl font-black text-slate-800">190 Phút</p></div>
+                                    </div>
+                                </div>
+                                <div className="bg-teal-50 rounded-2xl p-6 mb-10 border border-teal-200 flex items-start gap-4 text-teal-800">
+                                    <i className="fa-solid fa-circle-exclamation shrink-0 mt-1 text-xl"></i>
+                                    <div className="text-sm leading-relaxed">
+                                        <p className="font-bold mb-1">Hướng dẫn làm bài:</p>
+                                        <ul className="list-disc pl-5 space-y-1">
+                                            <li>Kết quả đúng/sai sẽ hiển thị <strong className="text-teal-900">ngay lập tức</strong> khi chọn.</li>
+                                            <li>Khi đã chọn, bạn <strong className="text-teal-900">không thể thay đổi</strong> đáp án của câu đó.</li>
+                                            <li>Sử dụng nút <strong className="text-teal-900">Đánh dấu cờ</strong> để lưu lại những câu khó.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <button onClick={startQuiz} className="w-full bg-teal-600 hover:bg-teal-700 text-white text-xl font-bold py-5 rounded-2xl transition-all shadow-lg hover:shadow-teal-600/40 flex items-center justify-center gap-3 uppercase tracking-wide">
+                                    <i className="fa-solid fa-play text-xl"></i> Bắt đầu làm bài
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                );
+            }
+
+            const currentQ = questions[currentIndex];
+            const hasAnsweredCurrent = !!answers[currentIndex];
+            const msg = getEncouragement();
+
+            return (
+                <div className="min-h-screen bg-slate-50 flex flex-col md:flex-row">
+                    {showMatrix && <div className="fixed inset-0 bg-slate-900/60 z-20 md:hidden backdrop-blur-sm" onClick={() => setShowMatrix(false)}></div>}
+                    
+                    <aside className={`fixed md:sticky top-0 right-0 h-screen w-[360px] md:w-[450px] bg-white border-l border-slate-200 z-30 flex flex-col transition-transform duration-300 ${showMatrix ? 'translate-x-0' : 'translate-x-full md:translate-x-0'} md:order-2 shadow-2xl md:shadow-none`}>
+                        <div className="p-6 border-b flex justify-between items-center bg-white sticky top-0">
+                            <h2 className="font-black text-slate-800 flex items-center gap-2 uppercase tracking-tighter text-lg"><i className="fa-solid fa-book-open text-xl text-teal-600"></i> Danh sách câu hỏi</h2>
+                            <button className="md:hidden text-slate-400 p-2 bg-slate-100 rounded-full hover:bg-slate-200 transition-colors" onClick={() => setShowMatrix(false)}><i className="fa-solid fa-xmark text-xl"></i></button>
+                        </div>
+                        <div className="flex-1 overflow-y-auto p-6 custom-scrollbar grid grid-cols-6 gap-3 content-start">
+                            {questions.map((q, i) => {
+                                let style = "bg-slate-50 text-slate-400 border-slate-200";
+                                if (!!answers[i]) style = answers[i] === questions[i].answer ? "bg-emerald-100 text-emerald-700 border-emerald-300" : "bg-red-100 text-red-700 border-red-300";
+                                if (currentIndex === i && appState !== 'review') style += " ring-2 ring-teal-500 ring-offset-2";
+                                if (flagged.has(i)) style += " !border-orange-400 !bg-orange-50 text-orange-600";
+                                return (
+                                    <button key={i} onClick={() => { if (appState === 'review') { const target = document.getElementById(`review-q-${i}`); if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' }); } else { setCurrentIndex(i); } if(window.innerWidth < 768) setShowMatrix(false); }} className={`h-12 w-full rounded-xl text-sm font-extrabold border-2 transition-all relative flex items-center justify-center hover:brightness-95 ${style}`}>
+                                        {i + 1}
+                                        {flagged.has(i) && <div className="absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-orange-500 rounded-full border-2 border-white shadow-sm"></div>}
+                                    </button>
+                                );
+                            })}
+                        </div>
+                        <div className="p-6 border-t bg-slate-50">
+                            {appState === 'quiz' ? (
+                                <button onClick={() => setAppState('result')} className="w-full bg-teal-700 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:bg-teal-800 transition-colors"><i className="fa-solid fa-paper-plane text-lg"></i> Nộp bài</button>
+                            ) : appState === 'review' ? (
+                                <button onClick={() => setAppState('result')} className="w-full bg-teal-700 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:bg-teal-800 transition-colors"><i className="fa-solid fa-arrow-left text-lg"></i> Về bảng điểm</button>
+                            ) : (
+                                <button onClick={restartQuiz} className="w-full bg-teal-600 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-teal-700 transition-colors"><i className="fa-solid fa-rotate-right text-lg"></i> Làm lại từ đầu</button>
+                            )}
+                        </div>
+                    </aside>
+
+                    <main className="flex-1 flex flex-col h-screen md:order-1 overflow-hidden">
+                        <header className="bg-white border-b px-6 py-4 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                            <div className="flex items-center gap-4">
+                                <div className="w-12 h-12 bg-teal-600 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-teal-200"><i className="fa-solid fa-brain text-2xl"></i></div>
+                                <div className="hidden sm:block"><h1 className="text-sm font-black text-slate-800 uppercase tracking-tight">Thần Kinh Sọ</h1><p className="text-[11px] text-slate-500 font-bold uppercase tracking-widest">Tài liệu bởi TeamDrCat</p></div>
+                            </div>
+                            <div className="flex items-center gap-4">
+                                {appState === 'quiz' && (
+                                    <React.Fragment>
+                                        <div className={`px-5 py-2.5 rounded-2xl font-mono text-xl font-black border-2 flex items-center gap-2 ${timeRemaining < 300 ? 'bg-red-50 border-red-200 text-red-600 animate-pulse' : 'bg-slate-50 border-slate-200 text-slate-700'}`}>
+                                            <i className="fa-regular fa-clock text-xl"></i> {formatTime(timeRemaining)}
+                                        </div>
+                                        <button onClick={togglePause} className="p-3 bg-slate-100 rounded-2xl hover:bg-slate-200 transition-colors text-teal-600">
+                                            {isPaused ? <i className="fa-solid fa-play text-xl"></i> : <i className="fa-solid fa-pause text-xl"></i>}
+                                        </button>
+                                    </React.Fragment>
+                                )}
+                                {appState === 'review' && <div className="px-5 py-2.5 rounded-2xl font-bold bg-orange-100 text-orange-700 flex items-center gap-2"><i className="fa-solid fa-eye text-lg"></i> <span className="hidden sm:inline">Chế độ xem lại</span></div>}
+                                <button className="md:hidden bg-slate-100 text-teal-600 px-4 py-3 font-bold rounded-2xl flex items-center gap-2" onClick={() => setShowMatrix(true)}><i className="fa-solid fa-bars text-lg"></i></button>
+                            </div>
+                        </header>
+
+                        <div ref={scrollContainerRef} className="flex-1 overflow-y-auto p-4 md:p-8 custom-scrollbar">
+                            <div className="max-w-4xl mx-auto w-full pb-8">
+                                {isPaused ? (
+                                    <div className="bg-white rounded-3xl p-16 text-center shadow-xl border border-slate-100 animate-in fade-in zoom-in duration-300 mt-10">
+                                        <div className="w-24 h-24 bg-teal-50 text-teal-600 rounded-full flex items-center justify-center mx-auto mb-8"><i className="fa-solid fa-pause text-5xl"></i></div>
+                                        <h2 className="text-3xl font-black text-slate-800 mb-4">Bài thi đang tạm dừng</h2>
+                                        <button onClick={togglePause} className="bg-teal-600 text-white px-12 py-4 rounded-2xl font-bold text-xl shadow-lg shadow-teal-200 hover:bg-teal-700 transition-all">Tiếp tục ngay</button>
+                                    </div>
+                                ) : appState === 'result' ? (
+                                    <div className="space-y-8 animate-in slide-in-from-bottom-8 duration-500 mt-4">
+                                        <div className="bg-white p-10 md:p-12 rounded-[2rem] text-center shadow-xl border border-slate-100 relative overflow-hidden">
+                                            <div className="absolute top-0 left-0 w-full h-2 bg-emerald-500"></div>
+                                            <div className="w-24 h-24 bg-emerald-500 text-white rounded-full flex items-center justify-center text-5xl mx-auto mb-6 shadow-lg border-4 border-emerald-50"><i className="fa-solid fa-shield-halved text-4xl"></i></div>
+                                            <h2 className="text-3xl font-black text-slate-800 mb-6">Hoàn thành bài test!</h2>
+                                            {msg && <div className={`p-6 rounded-2xl border mb-8 flex flex-col items-center gap-2 ${msg.color}`}><i className={`fa-solid ${msg.icon} text-4xl mb-1 opacity-80`}></i><h3 className="text-xl font-black uppercase tracking-wide">{msg.title}</h3><p className="text-base font-medium opacity-90 max-w-lg">{msg.text}</p></div>}
+                                            <div className="flex flex-col items-center gap-1 mb-8"><div className="flex items-baseline gap-2"><span className="text-7xl font-black text-slate-900 tracking-tighter">{calculateScore()}</span><span className="text-2xl font-bold text-slate-300">/ {questions.length}</span></div><p className="text-slate-400 font-bold uppercase tracking-widest text-xs">Điểm số của bạn</p></div>
+                                            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
+                                                <div className="bg-emerald-50 p-3 rounded-xl border border-emerald-100"><p className="text-[10px] font-black text-emerald-600 uppercase mb-1">Đúng</p><p className="text-xl font-black text-emerald-700">{calculateScore()}</p></div>
+                                                <div className="bg-red-50 p-3 rounded-xl border border-red-100"><p className="text-[10px] font-black text-red-600 uppercase mb-1">Sai</p><p className="text-xl font-black text-red-700">{Object.keys(answers).length - calculateScore()}</p></div>
+                                                <div className="bg-slate-50 p-3 rounded-xl border border-slate-200"><p className="text-[10px] font-black text-slate-500 uppercase mb-1">Bỏ qua</p><p className="text-xl font-black text-slate-600">{questions.length - Object.keys(answers).length}</p></div>
+                                                <div className="bg-teal-50 p-3 rounded-xl border border-teal-100"><p className="text-[10px] font-black text-teal-600 uppercase mb-1">Cờ</p><p className="text-xl font-black text-teal-700">{flagged.size}</p></div>
+                                            </div>
+                                            <button onClick={restartQuiz} className="w-full bg-slate-900 hover:bg-slate-800 text-white text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-slate-500/30 uppercase tracking-wide mb-3"><i className="fa-solid fa-rotate-right text-xl"></i> Làm lại bài test</button>
+                                            <button onClick={() => { setAppState('review'); setCurrentIndex(0); }} className="w-full bg-teal-100 hover:bg-teal-200 text-teal-700 text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all uppercase tracking-wide"><i className="fa-solid fa-eye text-xl"></i> Xem lại bài làm</button>
+                                        </div>
+                                    </div>
+                                ) : appState === 'review' ? (
+                                    <div className="space-y-6 animate-in fade-in duration-300">
+                                        <div className="bg-orange-50 p-4 rounded-2xl border border-orange-200 flex items-center justify-between shadow-sm sticky top-0 z-20"><h2 className="text-lg font-black text-orange-800 uppercase tracking-tight"><i className="fa-solid fa-list-check mr-2"></i> Danh sách tất cả câu hỏi</h2></div>
+                                        {questions.length > 0 ? questions.map((q, index) => {
+                                            const isSelected = !!answers[index];
+                                            const isCorrect = answers[index] === q.answer;
+                                            return (
+                                                <div key={index} id={`review-q-${index}`} className={`bg-white rounded-[1.5rem] shadow-sm border-2 p-6 md:p-8 relative overflow-hidden ${isSelected ? (isCorrect ? 'border-emerald-200' : 'border-red-200') : 'border-slate-200'}`}>
+                                                    <div className="flex justify-between items-center mb-6">
+                                                        <div className="flex items-center gap-3">
+                                                            <span className={`px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm ${isSelected ? (isCorrect ? 'bg-emerald-500' : 'bg-red-500') : 'bg-slate-400'}`}>Câu {q.id}</span>
+                                                            {isSelected ? (isCorrect ? <span className="text-emerald-600 font-bold text-sm"><i className="fa-solid fa-check mr-1"></i>Đúng</span> : <span className="text-red-600 font-bold text-sm"><i className="fa-solid fa-xmark mr-1"></i>Sai</span>) : <span className="text-slate-500 font-bold text-sm"><i className="fa-solid fa-minus mr-1"></i>Chưa trả lời</span>}
+                                                        </div>
+                                                    </div>
+                                                    <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-snug mb-6 whitespace-pre-wrap">{q.question}</h3>
+                                                    <div className="grid gap-3 mb-6">
+                                                        {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                                            const label = q.options[key];
+                                                            if (!label) return null;
+                                                            const isUserChoice = answers[index] === key;
+                                                            const isCorrectOption = q.answer === key;
+                                                            let stateStyle = "border-slate-200 bg-slate-50 text-slate-500 opacity-70 grayscale";
+                                                            if (isCorrectOption) stateStyle = "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-sm ring-1 ring-emerald-500";
+                                                            else if (isUserChoice) stateStyle = "bg-red-50 border-red-500 text-red-800 shadow-sm";
+                                                            return (
+                                                                <div key={key} className={`w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 relative ${stateStyle}`}>
+                                                                    <span className={`w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 ${isCorrectOption ? 'bg-emerald-500 text-white border-emerald-500' : isUserChoice ? 'bg-red-500 text-white border-red-500' : 'bg-white text-slate-500 border-2 border-slate-200'}`}>{key}</span>
+                                                                    <span className="text-base font-medium leading-normal flex-1 pr-8">{label}</span>
+                                                                    {isCorrectOption && <i className="fa-solid fa-circle-check text-2xl text-emerald-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                    {isUserChoice && !isCorrectOption && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                </div>
+                                                            );
+                                                        })}
+                                                    </div>
+                                                </div>
+                                            );
+                                        }) : (
+                                            <div className="bg-red-50 text-red-600 p-8 rounded-2xl text-center border-2 border-red-200">
+                                                <i className="fa-solid fa-triangle-exclamation text-4xl mb-3"></i>
+                                                <h3 className="text-xl font-bold">Chưa có dữ liệu câu hỏi</h3>
+                                                <p className="mt-2 text-sm font-medium">Bạn chưa dán nội dung câu hỏi, hoặc định dạng không đúng.</p>
+                                            </div>
+                                        )}
+                                    </div>
+                                ) : (
+                                    <div className="space-y-4">
+                                        {questions.length > 0 ? (
+                                            <div className="bg-white rounded-[1.5rem] shadow-sm border border-slate-200 p-6 md:p-8 relative overflow-hidden">
+                                                <div className="flex justify-between items-center mb-6">
+                                                    <div className="flex items-center gap-2">
+                                                        <span className="bg-teal-600 text-white px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest shadow-sm">Câu {currentQ ? currentQ.id : ''}</span>
+                                                        <span className="text-slate-400 font-bold text-xs tracking-widest uppercase">/ {questions.length}</span>
+                                                    </div>
+                                                    <button onClick={toggleFlag} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border ${flagged.has(currentIndex) ? 'bg-orange-50 border-orange-400 text-orange-600' : 'bg-white border-slate-200 text-slate-400 hover:text-slate-600'}`}><i className="fa-solid fa-flag text-sm"></i><span className="hidden sm:inline">Đánh dấu</span></button>
+                                                </div>
+                                                <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-snug mb-6 whitespace-pre-wrap">{currentQ ? currentQ.question : ''}</h3>
+                                                <div className="grid gap-3">
+                                                    {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                                        const label = currentQ ? currentQ.options[key] : null;
+                                                        if (!label) return null;
+                                                        const isSelected = answers[currentIndex] === key;
+                                                        const isCorrect = currentQ.answer === key;
+                                                        const showAnswerState = hasAnsweredCurrent;
+                                                        let stateStyle = "border-slate-200 bg-white hover:border-teal-300 hover:bg-teal-50/50";
+                                                        if (showAnswerState) {
+                                                            if (isCorrect) stateStyle = "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-sm";
+                                                            else if (isSelected) stateStyle = "bg-red-50 border-red-500 text-red-800 shadow-sm";
+                                                            else stateStyle = "opacity-50 border-slate-100 bg-slate-50 grayscale";
+                                                        }
+                                                        return (
+                                                            <button key={key} onClick={() => handleSelectAnswer(key)} disabled={showAnswerState} className={`group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative ${stateStyle}`}>
+                                                                <span className={`w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all ${showAnswerState ? (isCorrect ? 'bg-emerald-500 text-white border-emerald-500' : isSelected ? 'bg-red-500 text-white border-red-500' : 'bg-slate-200 text-slate-400 border-slate-200') : 'bg-white text-slate-500 border-2 border-slate-200 group-hover:bg-teal-600 group-hover:text-white group-hover:border-teal-600'}`}>{key}</span>
+                                                                <span className="text-base font-medium leading-normal flex-1 pr-8">{label}</span>
+                                                                {showAnswerState && isCorrect && <i className="fa-solid fa-circle-check text-2xl text-emerald-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                {showAnswerState && isSelected && !isCorrect && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                            </button>
+                                                        );
+                                                    })}
+                                                </div>
+                                            </div>
+                                        ) : (
+                                            <div className="bg-red-50 text-red-600 p-8 rounded-2xl text-center border-2 border-red-200 mt-10">
+                                                <i className="fa-solid fa-triangle-exclamation text-4xl mb-3"></i>
+                                                <h3 className="text-xl font-bold">Chưa có dữ liệu câu hỏi</h3>
+                                                <p className="mt-2 text-sm font-medium">Hệ thống không tìm thấy dữ liệu. Hãy kiểm tra lại file của bạn.</p>
+                                            </div>
+                                        )}
+
+                                        {questions.length > 0 && (
+                                            <div className="flex items-center justify-between gap-4 pt-4 pb-20 md:pb-4">
+                                                <button onClick={() => setCurrentIndex(p => Math.max(0, p - 1))} disabled={currentIndex === 0} className="flex-1 bg-white border border-slate-200 px-6 py-3.5 rounded-xl font-bold text-slate-500 hover:text-slate-800 disabled:opacity-0 transition-all flex items-center justify-center gap-2 uppercase tracking-wide text-xs"><i className="fa-solid fa-chevron-left text-sm"></i> <span className="hidden sm:inline">Câu trước</span></button>
+                                                <button onClick={() => setCurrentIndex(p => Math.min(questions.length - 1, p + 1))} disabled={currentIndex === questions.length - 1} className="flex-1 bg-white border border-slate-200 px-6 py-3.5 rounded-xl font-bold text-slate-800 hover:bg-slate-50 hover:border-slate-300 transition-all shadow-sm flex items-center justify-center gap-2 uppercase tracking-wide text-xs"><span className="hidden sm:inline">Câu tiếp</span> <i className="fa-solid fa-chevron-right text-sm"></i></button>
+                                            </div>
+                                        )}
+                                    </div>
+                                )}
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
